@@ -1,4 +1,4 @@
-Never Die in Vain 0.8.0-alpha 非公式日本語化
+Never Die in Vain 0.8.1-alpha 非公式日本語化
 日本語訳・校正　riyonasan
 
 導入
