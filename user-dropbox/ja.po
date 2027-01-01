@@ -12267,13 +12267,13 @@ msgid "POTATO"
 msgstr "最軽量"
 
 msgid "for very weak PCs (integrated graphics, old CPUs): ~480x270, the least of everything, the CPU's visual work cut furthest; the same fight"
-msgstr "内蔵グラフィックや旧型CPUなど、性能が低いPC向け。約480x270で各項目を最低限に抑え、映像処理のCPU負荷も最小にします。戦闘内容は変わりません。"
+msgstr "内蔵グラフィックや旧型CPUなど、性能が低いPC向け。約480x270で各項目を最低限に抑え、映像処理のCPU負荷も最小。戦闘内容は同じ"
 
 msgid "LOW"
 msgstr "低"
 
 msgid "for weaker PCs and older laptops: 640x360, less of everything, the lightest CPU effects"
-msgstr "性能が低めのPCや古いノートPC向け。640x360で各項目を控えめにし、CPUによるエフェクト処理を最も軽くします。"
+msgstr "性能が低めのPCや古いノートPC向け。640x360で各項目を控えめにし、CPUのエフェクト処理は最も軽く設定"
 
 msgid "RETRO"
 msgstr "レトロ"
@@ -12282,22 +12282,22 @@ msgid "MEDIUM"
 msgstr "中"
 
 msgid "RETRO's detail with a smooth picture: about half res, FXAA"
-msgstr "「レトロ」と同じ精細度で、映像を滑らかにします。解像度は約1/2、FXAAを使用します。"
+msgstr "「レトロ」と同じ精細度で滑らかな映像。解像度は約1/2、FXAAを使用"
 
 msgid "SHARP"
 msgstr "シャープ"
 
 msgid "2/3 res, MSAA 2x + SMAA, more detail at range"
-msgstr "解像度は2/3、MSAA 2X + SMAAを使用します。遠くのものも細かく描きます。"
+msgstr "解像度は2/3、MSAA 2X + SMAAを使用。遠くまで細かく描画"
 
 msgid "NATIVE"
 msgstr "ネイティブ"
 
 msgid "full res, MSAA 4x, the most detail (close-up animation the furthest out)"
-msgstr "フル解像度でMSAA 4Xを使用します。精細度が最高になり、近距離用のアニメーションも最も遠くまで表示します。"
+msgstr "フル解像度でMSAA 4Xを使用。精細度は最高で、近距離用アニメーションの表示範囲も最も広い"
 
 msgid "The world view's resolution: the biggest GPU cost. The pixel modes keep the hard-pixel retro look. FSR 2 QUALITY: drawn at 2/3 and rebuilt to the window's size over several frames: steady thin lines, does its own anti-aliasing (ANTI-ALIASING set aside), but trails and grain on moving BETA and no faster than FULL WINDOW here (the upscale costs about what it saves). FSR 1: drawn at 2/3 and sharpened up to the window: SHARP's cost, crisper, edges a little harder."
-msgstr "ゲーム空間を描画する解像度です。GPU負荷に最も影響します。ピクセル指定ではドットの輪郭がくっきりしたレトロな映像になります。「FSR 2 高画質」は2/3の解像度で描き、複数フレームからウィンドウの大きさに復元します。細線が安定し、独自に輪郭を滑らかにするため「アンチエイリアス」の設定は無効です。動くBETAには残像やざらつきが出ます。このゲームでは拡大処理で軽減分とほぼ同じ負荷がかかり、「ウィンドウと同じ」より速くはなりません。「FSR 1」は2/3で描き、輪郭を強調して拡大します。「シャープ」と同じ負荷でより鮮明になり、輪郭が少し硬くなります。"
+msgstr "ゲーム画面の描画解像度。GPU負荷への影響が最も大きい。ピクセル指定はドットの際立つレトロな映像。「FSR 2 高画質」は2/3の解像度で描き、複数フレームから復元。細線は安定し、独自の処理で「アンチエイリアス」は無効。動くBETAには残像やざらつきが出る。拡大処理に負荷がかかり「ウィンドウと同じ」より速くはならない。「FSR 1」は2/3で描き、輪郭を強調して拡大。「シャープ」と同じ負荷でより鮮明になるが、輪郭はやや硬い。"
 
 msgid "~480x270 PIXELS"
 msgstr "約480x270ピクセル"
@@ -12324,7 +12324,7 @@ msgid "FSR 2 QUALITY (2/3)"
 msgstr "FSR 2 高画質 (2/3)"
 
 msgid "Smooths jagged edges. MSAA costs GPU (4x the most) and only smooths the edges of shapes; FXAA is nearly free but softer; SMAA is nearly free and sharper than FXAA; MSAA 2X + SMAA (SHARP's): MSAA on the shapes' edges, SMAA on what it misses (wires, thin rails), at next to no extra cost. TAA blends over several frames: steady when still, but soft, and the BETA smear when they or you move fast. The cockpit keeps MSAA 2x with SMAA and TAA."
-msgstr "輪郭のギザギザを滑らかにします。MSAAは形状の輪郭だけに効き、GPU負荷がかかります (4Xが最大)。FXAAは負荷がほぼなく、ややぼやけます。SMAAも負荷がほぼなく、FXAAより鮮明です。「シャープ」で使うMSAA 2X + SMAAは、形状の輪郭をMSAAで処理し、そこから漏れる電線や細い手すりなどをSMAAで補います。追加負荷はごくわずかです。TAAは複数フレームを合成するため静止時は安定しますが、ややぼやけ、自機やBETAが高速で動くとBETAの像が流れます。SMAAやTAAを選んでも管制ユニットの描画にはMSAA 2Xを併用します。"
+msgstr "輪郭のギザギザを軽減。MSAAは形状の輪郭だけに効き、GPU負荷は4Xで最大。FXAAとSMAAはどちらも軽く、FXAAはややぼやけ、SMAAはより鮮明。「シャープ」のMSAA 2X + SMAAは、MSAAで拾えない電線や細い手すりなどをわずかな追加負荷で補う。TAAは複数フレームを合成し、静止時は安定するがややぼやけ、自機やBETAが高速で動くとBETAの像が流れる。SMAA・TAAでも管制ユニットにはMSAA 2Xを併用。"
 
 msgid "FXAA"
 msgstr "FXAA"
@@ -12348,7 +12348,7 @@ msgid "SHADOWS"
 msgstr "影"
 
 msgid "Sun shadows from the machines. Costs GPU and draw calls; OFF is the original look."
-msgstr "日光で機体が落とす影です。GPU負荷と描画命令が増えます。オフで従来の見た目になります。"
+msgstr "日光で機体が落とす影を表示。GPU負荷と描画命令が増加。オフで従来表示。"
 
 msgid "LOW (150 M)"
 msgstr "低 (150 m)"
@@ -12357,7 +12357,7 @@ msgid "HIGH (500 M)"
 msgstr "高 (500 m)"
 
 msgid "How far the world is drawn (distance fog hides the edge). Shorter saves GPU on big vistas; every BETA is still there."
-msgstr "地形などをどこまで描くかを設定します。遠景の端は霧で隠します。短くすると見晴らしのよい場所でGPU負荷が下がります。BETAの数や位置は変わりません。"
+msgstr "地形などを描く距離。遠景の端は霧で隠す。短くすると見晴らしのよい場所でGPU負荷が下がる。BETAの数や位置は変わらない。"
 
 msgid "8 KM"
 msgstr "8 km"
@@ -12369,7 +12369,7 @@ msgid "24 KM"
 msgstr "24 km"
 
 msgid "How far TSFs and BETA keep their full meshes before simpler ones. Further costs GPU (triangles). SHORT up: the TSFs, their guns and shields lit per pixel (smooth, no triangles showing); STANDARD up: the army's vehicles and the props too. SHORTEST: lit per vertex, the cheapest."
-msgstr "戦術機とBETAを簡略モデルに切り替える距離です。遠くまで精密に描くほど三角形の数が増え、GPU負荷が上がります。「短」以上では戦術機、銃、盾の照明をピクセル単位で計算し、三角形の境目を滑らかにします。「標準」以上では軍用車両や小物にも適用します。「最短」は頂点単位で計算するため最も軽くなります。"
+msgstr "戦術機とBETAを簡略モデルに切り替える距離。遠くまで精密に描くほど三角形が増え、GPU負荷が上がる。「短」以上で戦術機・銃・盾の照明をピクセル単位で計算し、三角形の境目を滑らかにする。「標準」以上では軍用車両や小物にも適用。「最短」は頂点単位で計算し、負荷が最も軽い。"
 
 msgid "SHORTEST"
 msgstr "最短"
@@ -12384,13 +12384,13 @@ msgid "FARTHEST"
 msgstr "最遠"
 
 msgid "Extra BETA detail inside the optical zoom inset (Z): walking meshes far off. Costs GPU while zoomed."
-msgstr "光学ズーム (Z) の小窓内では、遠くのBETAも歩行モデルで詳しく描きます。ズーム中はGPU負荷が上がります。"
+msgstr "光学ズーム（Z）の小窓で遠くのBETAも歩行モデルで詳しく描画。ズーム中のGPU負荷が増加。"
 
 msgid "HIGH"
 msgstr "高"
 
 msgid "How far facades keep their windows, signs and wear. Costs GPU in towns."
-msgstr "建物の窓、看板、外壁の傷みを描く距離です。市街地でGPU負荷がかかります。"
+msgstr "建物の窓・看板・外壁の傷みを描く距離。市街地でGPU負荷が増加。"
 
 msgid "SHORTEST (160 M)"
 msgstr "最短 (160 m)"
@@ -12408,7 +12408,7 @@ msgid "GORE & DEBRIS"
 msgstr "流血と破片"
 
 msgid "Chunks, blood and ichor from kills and hits. Fewer: less GPU in big fights."
-msgstr "命中時や撃破時に飛び散る肉片、血、体液の量です。減らすと大規模戦闘でGPU負荷が下がります。"
+msgstr "命中・撃破時に飛び散る肉片・血・体液の量。減らすと大規模戦闘でのGPU負荷が下がる。"
 
 msgid "LOWEST"
 msgstr "最低"
@@ -12426,13 +12426,13 @@ msgid "PARTICLES"
 msgstr "パーティクル"
 
 msgid "Sparks, dirt, scraps, BETA dust, chaff glitter. Fewer: less overdraw. Chaff blocks beams the same."
-msgstr "火花、土煙、破片、BETAが巻き上げるほこり、チャフのきらめきの量です。減らすと同じ箇所を重ねて描く処理が軽くなります。チャフがレーザーを遮る効果は変わりません。"
+msgstr "火花・土煙・破片・BETAの粉じん・チャフのきらめきの量。減らすと重ね描きの負荷が軽くなる。チャフの光線遮断効果は同じ。"
 
 msgid "CROWD DENSITY"
 msgstr "群衆の密度"
 
 msgid "Civilian figures drawn in refugee missions (the same people, fewer figures). Applies next mission."
-msgstr "避難任務で画面に描く民間人の数です。表示を減らしても実際の人数は変わりません。次の任務から反映されます。"
+msgstr "【次の任務から】避難任務で画面に描く民間人の数。減らしても実際の人数は変わらない。"
 
 msgid "QUARTER"
 msgstr "1/4"
@@ -12441,7 +12441,7 @@ msgid "HALF"
 msgstr "1/2"
 
 msgid "How far trees are drawn (and, with GROUND PAINTERLY, how far ahead its grass and bushes reach). Trees still stop rounds at any range. 1.4 KM (POTATO) also leaves out GROUND DETAIL's scatter and the GRASS (looks only)."
-msgstr "樹木を描く距離です。「地面」が「絵画調」の場合は草や低木を描く距離にも影響します。距離にかかわらず、木は弾を遮ります。「最軽量」の1.4 kmでは、「地面の細部」で配置する小物と「草」も非表示になります。変わるのは見た目だけです。"
+msgstr "樹木を描く距離。「地面」が「絵画調」なら草や低木の描画距離にも適用。「1.4 km (小物なし)」では「地面の細部」の小物と「草」も非表示。見た目のみ変わり、距離にかかわらず木は弾を遮る。"
 
 msgid "1.4 KM (NO SCATTER)"
 msgstr "1.4 km (小物なし)"
@@ -12456,7 +12456,7 @@ msgid "3.5 KM"
 msgstr "3.5 km"
 
 msgid "The side and chin sensor screens' resolution and refresh: three extra views, GPU."
-msgstr "側面と顎部のセンサーモニターの解像度と更新頻度です。追加で3つの視点を描画するため、GPU負荷がかかります。"
+msgstr "側面と顎部のセンサーモニターの解像度と更新頻度。追加で3視点を描画するためGPU負荷が増加。"
 
 msgid "LOWEST (10 HZ)"
 msgstr "最低 (10 Hz)"
@@ -12468,40 +12468,40 @@ msgid "MAX"
 msgstr "最大"
 
 msgid "LOW: the original plain sky. MEDIUM: drifting clouds and their shadows, war smoke, a colour grade per weather, glow, rain on the screens, puddles, lightning, ash at the front. HIGH: more cloud layers, more ash. Small GPU cost."
-msgstr "「低」は従来の簡素な空です。「中」では流れる雲とその影、戦場の煙、天候ごとの色調、光のにじみ、画面の雨粒、水たまり、稲妻、前線に舞う灰を描きます。「高」では雲の層と灰の量が増えます。GPU負荷はわずかです。"
+msgstr "「低」は従来の空。「中」は流れる雲と影、戦煙、天候別の色調、光のにじみ、画面の雨粒、水たまり、稲妻、前線の灰を追加。「高」は雲の層と灰が増える。GPU負荷は軽め。"
 
 msgid "With SKY / WEATHER FX MEDIUM or HIGH. HIGH: volumetric cumulus, lit toward the sun (bright tops, darker bases, a silver lining round the sun), drifting with the wind over their own shadows; a heavy lumpy deck in grey weather; high cirrus; the sun hidden by the clouds that cross it. GPU only (drawn at half resolution), no CPU. STANDARD: the painted sky as before."
-msgstr "「空・天候エフェクト」が「中」か「高」のときに有効です。「高」では立体的な積雲が風に流れ、地上の雲影も一緒に動きます。日を受ける上部は明るく、底は暗く、太陽の周りでは雲の縁が銀色に輝きます。曇天時は厚く起伏のある雲が空を覆います。上空には巻雲が浮かび、太陽の前を雲が通ると日が陰ります。解像度を半分にしてGPUだけで描画し、CPU負荷は増えません。「標準」は従来の手描きの空です。"
+msgstr "「空・天候エフェクト」が「中」以上で有効。「標準」は従来の手描きの空。「高」は立体的な積雲と地上の影が風で動き、雲が日を遮る。日差しで雲の上部や縁が輝き、底は暗くなる。曇天時は厚い雲、高空には巻雲を描画。半解像度でGPUのみ使用。"
 
 msgid "Helps the BETA stand out from the ground and the air: darker living BETA, a soft contact shadow under the big ones (Grappler, Destroyer, Fort-class), under a grey sky a low sun direction behind the cloud (a lit and a shaded side) and a thinner ground haze, big cloud shadows drifting over the land (SKY / WEATHER FX MEDIUM or HIGH), darker smoother wet sand by the sea. No shadow maps; next to no cost. OFF: as before."
-msgstr "地上でも上空からでもBETAを見分けやすくします。生きているBETAを暗めに描き、大型種 (要撃級、突撃級、要塞級) の足元に柔らかな影を付けます。曇天時は雲の向こうの低い太陽で明暗を付け、地表のもやを薄くします。「空・天候エフェクト」が「中」か「高」なら大きな雲の影が地上を流れます。海辺の濡れた砂は暗く滑らかになります。シャドウマップを使わないため、負荷はほぼありません。オフで従来の表示に戻ります。"
+msgstr "生きたBETAを暗くし、要撃級・突撃級・要塞級の足元に影を付けて見分けやすくする。曇天では低い日差しで陰影を付け、地表のもやを軽減。「空・天候エフェクト」が「中」以上なら雲の影も移動。海辺の濡れた砂は暗く滑らかになる。シャドウマップ不使用で負荷はごく小さい。オフで従来表示。"
 
 msgid "Under a grey sky, a few faint beams of light falling through breaks in the cloud onto the land and the sea, slanting with the sun and drifting with the clouds. Small GPU cost. OFF: none."
-msgstr "曇天時に雲の切れ間から陸や海へ淡い光が数筋差し込みます。光は太陽の位置に合わせて傾き、雲とともに動きます。GPU負荷はわずかです。オフでは表示しません。"
+msgstr "曇天時、雲の切れ間から陸や海へ差し込む淡い光の筋を表示。太陽の位置に合わせて傾き、雲とともに移動。GPU負荷はわずか。オフで非表示。"
 
 msgid "Screen-space ambient occlusion and bounce light (SSAO + SSIL): soft shade where things meet the ground and each other (under the machines, in the trenches, round the buildings), and a little of the lit ground's colour bounced back up onto them. GPU only, no CPU. OFF: as before."
-msgstr "スクリーンスペース環境遮蔽と間接光 (SSAO + SSIL) を使います。機体の下、塹壕の中、建物の周囲など、物同士や地面と接する部分に柔らかな影が付き、日を受けた地面の色がわずかに照り返します。GPUだけを使い、CPU負荷は増えません。オフで従来の表示に戻ります。"
+msgstr "環境遮蔽と間接光（SSAO + SSIL）で、機体の下・塹壕の中・建物の周囲など、物が接する部分に柔らかな影を描く。日の当たる地面の色もわずかに照り返す。GPUのみ使用。オフで従来表示。"
 
 msgid "A thin lit haze in the air near you: the sun glows through it, and muzzle flashes, blasts, flares and the laser kills light the dust and smoke around them (thicker at the front and in bad weather). GPU only, no CPU. OFF (every preset): the plain distance fog alone."
-msgstr "自機の周囲に薄く光るもやを描きます。太陽の光がもや越しににじみ、発砲や爆発、フレア、レーザーによる撃破の光が周囲のほこりや煙を照らします。前線や悪天候時はもやが濃くなります。GPUだけを使い、CPU負荷は増えません。オフでは通常の遠景の霧だけを描きます。どのプリセットでも初期設定はオフです。"
+msgstr "自機周辺のもやに日光がにじみ、発砲・爆発・フレア・レーザーによる撃破の光が砂ぼこりや煙を照らす。前線や悪天候では濃くなる。GPUのみ使用。全プリセットで初期値はオフ（遠景の霧のみ）。"
 
 msgid "The air shimmering behind the jump units' plumes while they fire (every machine) and for a moment round a Laser-class's beam: a faint refraction of what's behind. GPU only, no CPU. OFF: none."
-msgstr "全機の跳躍ユニットが噴射する際、噴煙の後ろに陽炎が立ち、背景がわずかに屈折して見えます。光線級のレーザーの周囲にも一瞬同じ効果が出ます。GPUだけを使い、CPU負荷は増えません。オフでは表示しません。"
+msgstr "跳躍ユニットの噴射中は噴煙の後ろに陽炎が立ち、背景がわずかに屈折する（全機共通）。光線級の照射時も光線の周りに一瞬発生。GPUのみ使用。オフで効果なし。"
 
 msgid "The painted ground drawn through the engine's lighting (GROUND PAINTERLY): CONTACT SHADING's soft shade reaches it round the machines' and the BETA's feet and under walls, blasts and muzzle flashes light it, and SHADOWS fall on it. Same colours. GPU only. OFF: the ground lit by its own shader, as before."
-msgstr "「地面」が「絵画調」のとき、手描きの地面にゲームエンジンの照明を適用します。機体やBETAの足元、壁の下には「接触部の陰影」の柔らかな影が付き、爆発や発砲の光が地面を照らし、「影」の設定による影も落ちます。地面の色は変わりません。GPUだけを使います。オフでは従来どおり専用シェーダーで地面を照らします。"
+msgstr "「地面」が「絵画調」なら手描きの地面にゲームエンジンの照明を適用。機体・BETA・壁の足元に「接触部の陰影」が付き、爆発や発砲の光と「影」の設定も反映。地面の色は変わらない。GPUのみ使用。オフで従来の専用シェーダーを使用。"
 
 msgid "EFFECTS & ANIMATION (CPU)"
 msgstr "エフェクトとアニメーション (CPU)"
 
 msgid "The CPU spent on what you see and hear, never on what happens: how often and how far out the BETA's close-up animations (reaching, biting, idling, a herd's walk) are updated, how small a far TSF must be on screen before it's animated less often, and how many explosions, sounds and hull thumps play at once. LOW frees CPU in big fights on weaker PCs; POTATO goes further (the HUD's gauges and the radio box redrawn less often, the tank crews' idle motions, fewer BETA ground shadows, gore lying half as long). The fight itself (every BETA, hit and decision) is identical at every setting."
-msgstr "映像と音声に使うCPU処理量を調整します。BETAの近距離アニメーション (手を伸ばす、噛みつく、待機する、群れで歩く) の更新頻度と範囲、遠くの戦術機が画面上でどれだけ小さくなったら更新頻度を下げるか、同時に再生する爆発や効果音、機体への衝撃などの数が変わります。「低」は性能が低めのPCで大規模戦闘時のCPU負荷を下げます。「最軽量」はさらにHUDの計器と無線欄の更新や戦車乗員の待機動作を間引き、BETAの足元の影を減らし、肉片などが残る時間を半分にします。どの設定でもBETAの数や判断、命中判定など戦闘内容は同じです。"
+msgstr "映像と音声のCPU負荷を調整。近くのBETAの動作（手を伸ばす・噛みつく・待機・群れで歩く）の更新頻度と範囲、遠くの戦術機の更新頻度を下げる基準、爆発・効果音・機体への衝撃などの同時再生数が変わる。「低」は低性能PCでの大規模戦闘向け。「最軽量」はさらにHUDの計器・無線欄の更新と戦車乗員の待機動作を間引き、BETAの足元の影を減らし、肉片などが残る時間を半減。BETAの数や判断、命中判定には影響なし。"
 
 msgid "TSF ANIMATION RANGE (CPU)"
 msgstr "戦術機のアニメーション範囲 (CPU)"
 
 msgid "How near another TSF must be before its limbs are animated every frame. NEAR: every frame inside about 60 m, then every 2nd, 3rd, 4th and 8th frame as it gets further off (a little steppy on machines in the middle distance): about a quarter less CPU spent animating TSFs, most in a fight with many of them. FAR: every frame out to about 170 m, smoother, more CPU. (Distances at 1440p; EFFECTS & ANIMATION scales them.) Looks only: the machines fly and fight the same. NATIVE sets FAR, the other presets NEAR."
-msgstr "他の戦術機の手足を毎フレーム動かす距離です。「近」は約60 m以内で毎フレーム、それより遠くでは距離に応じて2、3、4、8フレームごとに更新します。中距離の機体は少しカクつきますが、戦術機のアニメーションに使うCPU処理量を約1/4削減でき、機数の多い戦闘で特に効果があります。「遠」は約170 mまで毎フレーム更新するため滑らかですが、CPU負荷は増えます。距離は1440pでの目安で、「エフェクトとアニメーション」によって変わります。機体の飛行や戦闘には影響しません。「ネイティブ」では「遠」、他のプリセットでは「近」です。"
+msgstr "他機の手足を毎フレーム描画する距離。「近」は約60 mまで。以遠は2・3・4・8フレームごとに更新。中距離で少しカクつくが、機体のアニメーションに使うCPU負荷が約25％減り、多数機の戦闘で特に有効。「遠」は約170 mまで。滑らかだがCPU負荷が増す。距離は1440p基準で「エフェクトとアニメーション (CPU)」により変動。飛行・戦闘への影響なし。「ネイティブ」は「遠」、他は「近」。"
 
 msgid "NEAR"
 msgstr "近"
@@ -12510,13 +12510,13 @@ msgid "TREE DESTRUCTION RANGE (CPU)"
 msgstr "樹木の破壊範囲 (CPU)"
 
 msgid "How far from you trees can be shot down. 300 M lets you bring down woods further out, but costs more CPU in big fights. 160 M is how it worked before 0.7.8. SHARP and NATIVE use 300 M, the other presets 160 M. Unlike the other CPU options, this one changes the fight, not just the look."
-msgstr "自機からどこまでの木を撃ち倒せるかを設定します。300 mなら遠くの木々も倒せますが、大規模戦闘でCPU負荷が上がります。160 mはバージョン0.7.8より前と同じ仕様です。「シャープ」と「ネイティブ」では300 m、他のプリセットでは160 mです。他のCPU設定と違い、見た目に加えて戦闘にも影響します。"
+msgstr "自機から木を撃ち倒せる距離。300 mは遠くの木も倒せるが、大規模戦闘でCPU負荷が増加。160 mは0.7.8より前と同じ。「シャープ」「ネイティブ」は300 m、他のプリセットは160 m。他のCPU設定と違い、戦闘にも影響する。"
 
 msgid "VSYNC"
 msgstr "垂直同期"
 
 msgid "Locks to the monitor's refresh: no tearing, a little more input latency. ADAPTIVE: locked while the game keeps up, but a frame that runs a little long is shown at once (a brief tear) instead of waiting a whole refresh: no drops from 60 straight to 30-40."
-msgstr "モニターのリフレッシュレートに合わせて画面のずれを防ぎます。入力遅延は少し増えます。「適応型」は描画が間に合う間は同期し、わずかに遅れたフレームは次の更新を待たずに表示します。一瞬画面がずれることはありますが、60 FPSから一気に30～40 FPSまで落ちるのを防ぎます。"
+msgstr "モニターの更新に同期して画面のずれを防ぐ。入力遅延はやや増加。「適応型」は描画が間に合う間だけ同期し、少し遅れたフレームは次の更新を待たずに表示。一瞬ずれることはあるが、60 FPSから30～40 FPSへの急落を防ぐ。"
 
 msgid "ADAPTIVE"
 msgstr "適応型"
@@ -12525,13 +12525,13 @@ msgid "FPS CAP"
 msgstr "FPS上限"
 
 msgid "Highest frame rate. Lower saves power and heat; UNLIMITED for the least latency."
-msgstr "フレームレートの上限です。下げると消費電力と発熱を抑えられます。遅延を最小限にするには「無制限」を選びます。"
+msgstr "上限を下げると消費電力と発熱が減る。入力遅延を最小限にするなら「無制限」。"
 
 msgid "WINDOW MODE"
 msgstr "ウィンドウモード"
 
 msgid "Windowed, borderless (fills the screen) or exclusive fullscreen (can be a little faster)."
-msgstr "ウィンドウ、ボーダーレス (画面全体に表示)、排他フルスクリーン (少し速くなる場合があります) から選びます。"
+msgstr "「ウィンドウ」「ボーダーレス」（画面全体に表示）「フルスクリーン」（排他表示でやや高速な場合あり）から選択。"
 
 msgid "WINDOWED"
 msgstr "ウィンドウ"
@@ -12546,7 +12546,7 @@ msgid "COCKPIT FOV"
 msgstr "コックピットの視野角"
 
 msgid "The pilot's field of view in the cockpit (the sensor pictures are the same)."
-msgstr "管制ユニット内での衛士の視野角です。センサー映像は変わりません。"
+msgstr "管制ユニット内の視野角。センサー映像には影響なし。"
 
 msgid "74 (DEFAULT)"
 msgstr "74 (既定)"
@@ -12555,7 +12555,7 @@ msgid "SCREEN LOOK"
 msgstr "モニターの表示"
 
 msgid "How the cockpit's display panels (and the zoom inset) show the sensor picture. CURRENT is the original greyed picture; the rest show it clear, with a touch of screen. No GPU difference."
-msgstr "管制ユニットのモニターとズーム小窓に映るセンサー映像の見た目です。「現行」は従来の灰色がかった映像です。他の設定では鮮明な映像にモニターらしい質感を少し加えます。GPU負荷は同じです。"
+msgstr "管制ユニットのモニターとズーム小窓に映るセンサー映像の質感。「現行」は従来の灰色がかった映像。他の設定では鮮明な映像にモニターらしい質感を加える。GPU負荷は同じ。"
 
 msgid "CURRENT"
 msgstr "現行"
@@ -12576,7 +12576,7 @@ msgid "COCKPIT VIEW"
 msgstr "コックピット視点"
 
 msgid "CLASSIC: the head sensor sees a fixed cone; side and chin sensors fill the rest at 20-30 Hz, and the screens stretch what none of them sees. NEW: the head sensor is fitted to your view every frame: nothing stretched or torn at the edges, and no extra sensor views to draw."
-msgstr "「従来式」は頭部センサーの視野が固定で、残りを側面と顎部のセンサーが20～30 Hzで補います。どのセンサーにも映らない部分は映像を引き伸ばして埋めます。「新規」は毎フレーム、視点に合わせて頭部センサーの視野を調整します。画面の端で映像が伸びたり途切れたりせず、追加のセンサー映像を描く必要もありません。"
+msgstr "「従来式」は頭部センサーの視野を固定し、側面と顎部のセンサーで残りを20～30 Hzで補う。死角は映像を引き伸ばして埋める。「新規」は毎フレーム視点に合わせて頭部センサーの視野を調整。画面端で映像が伸びたり途切れたりせず、追加のセンサー映像も不要。"
 
 msgid "CLASSIC"
 msgstr "従来式"
@@ -12585,7 +12585,7 @@ msgid "COCKPIT LAYOUT"
 msgstr "管制ユニットの構成"
 
 msgid "CLASSIC: the armoured cockpit with its framed screens, consoles and walls. LORE: the Codex's control unit: the connect seat and its console arms in a sealed pod, the outside projected all round you with nothing framing it. Takes effect on the next sortie. In VR this is VR's own choice, LORE to begin with."
-msgstr "「従来式」は枠付きモニター、コンソール、壁のある装甲コックピットです。「設定準拠」は資料に登場する管制ユニットを再現します。密閉ポッド内にコネクトシートとコンソールアームがあり、枠のない全周映像が視界を覆います。次の出撃から反映されます。VRでは別に設定でき、初期設定は「設定準拠」です。"
+msgstr "【次の出撃から】「従来式」は枠付きモニター・コンソール・壁のある装甲コックピット。「設定準拠」は密閉ポッド内にコネクトシートとコンソールアームを備え、枠のない全周映像が視界を覆う管制ユニット。VRは別設定で、初期値は「設定準拠」。"
 
 msgid "LORE"
 msgstr "設定準拠"
@@ -12597,7 +12597,7 @@ msgid "COCKPIT MOTION"
 msgstr "管制ユニット内の視点移動"
 
 msgid "How the pilot's head moves with the machine. SUBTLE: strafes and side kicks (A / D) ease the view over instead of jerking it, and NOE leans the view forward 3 degrees. FULL: the original sharp sideways response, and a 5 degree lean in NOE. The machine, its aim and the reticle are the same either way. No cost."
-msgstr "機体の動きに衛士の頭がどう追従するかを設定します。「控えめ」は横移動や横への蹴り出し (A / D) で視点が緩やかに動き、NOE飛行時には3度前傾します。「最大」は従来どおり横方向に鋭く反応し、NOE飛行時には5度前傾します。機体の動作、照準、照準標はどちらでも同じです。処理負荷は増えません。"
+msgstr "機体の動きに合わせた衛士の頭の動き。「控えめ」は横移動や横への蹴り出し（A / D）で視点が緩やかに動き、NOE飛行時に3度前傾。「最大」は従来どおり横方向に鋭く反応し、NOE飛行時に5度前傾。機体の動作・照準・照準標は同じ。追加負荷なし。"
 
 msgid "SUBTLE"
 msgstr "控えめ"
@@ -12606,19 +12606,19 @@ msgid "CAMERA SHAKE"
 msgstr "カメラの揺れ"
 
 msgid "Every shake and jolt of the view, cockpit and chase cameras alike: hits, landings, dashes, the guns, the hull shuddering low and fast. OFF: a steady view (the machine flies the same). No cost."
-msgstr "被弾、着地、ダッシュ、発砲、低空高速飛行時の機体の振動など、コックピット視点と追尾視点の揺れをすべて調整します。オフで視点が安定します。機体の飛行は変わりません。処理負荷は増えません。"
+msgstr "被弾・着地・ダッシュ・発砲・低空高速飛行時の揺れを調整。コックピット視点と追尾視点の両方に適用。オフで揺れなし。飛行性能や処理負荷には影響なし。"
 
 msgid "MOTION BLUR"
 msgstr "モーションブラー"
 
 msgid "The speed effects on the view: the air streaks and vapour rushing past, the field of view widening on boost, and the sensor pictures smearing (SPEED SMEAR sets how). OFF: a clear, steady picture at any speed. No cost."
-msgstr "流れる気流や水蒸気、ブースト時の視野の広がり、センサー映像の流れ方 (「高速時の残像」で調整) などの速度演出です。オフにすると速度を問わず鮮明で安定した映像になります。処理負荷は増えません。"
+msgstr "気流・水蒸気の流れやブースト時の視野の広がり、センサー映像の流れ（「高速時の残像」で調整）を表現。オフでは速度を問わず鮮明で安定した映像。追加負荷なし。"
 
 msgid "SPEED SMEAR"
 msgstr "高速時の残像"
 
 msgid "The sensor pictures smearing toward the edges at speed (and a colour split on boost). STRONG is the original, with the scanline tear. No GPU difference."
-msgstr "高速移動時にセンサー映像が画面の端へ流れ、ブースト時には色がずれます。「強」は走査線の乱れを含む従来の表示です。GPU負荷は同じです。"
+msgstr "高速移動時にセンサー映像が画面端へ流れ、ブースト時には色がずれる。「強」は走査線の乱れを含む従来表示。GPU負荷は同じ。"
 
 msgid "STRONG"
 msgstr "強"
@@ -12627,13 +12627,13 @@ msgid "SPEED FX"
 msgstr "速度演出"
 
 msgid "Low and fast: grass, leaves and grit streaking past in the first metres over the ground, the hull shuddering, the chase view banking into turns and buffeting. OFF: none of that (the jump units' dust and spray and the machines' contact shadows stay: they tell you you're on the units). Next to no cost."
-msgstr "地表から数mを高速で飛ぶと、草や葉、小石が流れ、機体が振動し、追尾視点が旋回に合わせて傾いたり風にあおられたりします。オフではこれらの効果がなくなります。跳躍ユニットの使用を見分けられるよう、砂煙や水しぶき、機体の足元の影は残ります。負荷はほぼありません。"
+msgstr "地表から数mを高速で飛ぶと草・葉・小石が流れ、機体が振動し、追尾視点が旋回に合わせて傾いたり風にあおられたりする。オフでも跳躍ユニットの使用を見分けられるよう、砂煙・水しぶき・機体の足元の影は残る。負荷はごくわずか。"
 
 msgid "ANIME LOOK"
 msgstr "アニメ調"
 
 msgid "A test look: thin ink lines and softly banded light on the machines, vehicles, buildings and the cockpit (never the BETA, the ground or the HUD). LIGHT costs a little GPU; STRONG is heavier ink for comparing. OFF is the normal look."
-msgstr "試験的な表示です。機体、車両、建物、管制ユニットに細い輪郭線を引き、明暗を柔らかく段階分けします。BETA、地面、HUDには適用しません。「ライト」はGPU負荷がわずかに増えます。「強」は比較用に輪郭線を太くします。オフで通常の表示になります。"
+msgstr "試験機能。機体・車両・建物・管制ユニットに細い輪郭線を引き、明暗を柔らかく段階分けする。BETA・地面・HUDは対象外。「ライト」はGPU負荷がわずかに増加。「強」は比較用に輪郭線を太くする。オフで通常表示。"
 
 msgid "LIGHT"
 msgstr "ライト"
@@ -12642,13 +12642,13 @@ msgid "MISSION STYLE"
 msgstr "任務の描画スタイル"
 
 msgid "Retired: its pixel-art clutter, the little cone cedars and round bushes, is gone. The painterly layers replace it: GROUND, SKY STYLE, TREES, PROPS STYLE."
-msgstr "廃止された設定です。ドット絵の小さな円錐形の杉や丸い茂みはなくなり、絵画調の描画を「地面」「空のスタイル」「樹木」「建物・小物のスタイル」で個別に設定できるようになりました。"
+msgstr "廃止済み。ドット絵の円錐形の杉や丸い茂みはなくなり、絵画調の描画は「地面」「空のスタイル」「樹木」「建物・小物のスタイル」で個別に設定可能。"
 
 msgid "SKY STYLE"
 msgstr "空のスタイル"
 
 msgid "The sky and the far land (graphics layer 2). CLASSIC: the original. PAINTERLY: big painted cumulus lit on the sun's side and cool blue in the shade, a deeper blue overhead, a bank of cloud along the horizon (at SKY / WEATHER FX MEDIUM or HIGH), and three blue mountain ranges round the map, in a softer blue haze. AFTERNOON: the same under a low golden late-afternoon sun (long shadows, warm light, cool shade; fair weather). Small GPU cost."
-msgstr "空と遠景の地形を描く第2レイヤーです。「従来式」は元の表示です。「絵画調」は大きな手描きの積雲に日が差し、日陰は涼しげな青、真上の空は深い青になります。「空・天候エフェクト」が「中」か「高」なら地平線に雲が連なります。マップの周囲には淡い青のもやにかすむ3連の山並みを描きます。「絵画調・午後」は晴天時に夕方の低い金色の太陽が同じ景色を照らし、長い影と暖かな日なた、涼しげな日陰を描きます。GPU負荷はわずかです。"
+msgstr "空と遠景（第2レイヤー）。「従来式」は元の表示。「絵画調」は青い陰影の手描き積雲、頭上の深い青空、青いもやにかすむ周囲の3連の山並みを描く。「空・天候エフェクト」が「中」以上なら地平線に雲を追加。「絵画調・午後」は晴天時に低い夕日が差し、暖かな金色の日なたと長く涼しげな影ができる。GPU負荷は軽め。"
 
 msgid "PAINTERLY"
 msgstr "絵画調"
@@ -12660,28 +12660,28 @@ msgid "GRASS"
 msgstr "草"
 
 msgid "With GROUND PAINTERLY: 3D grass tufts, bushes and blades over the painted ground. OFF (default): the painted ground alone (no pop-in at speed)."
-msgstr "「地面」が「絵画調」のとき、手描きの地面に3Dの草むら、低木、草の葉を追加します。初期設定のオフでは手描きの地面だけを表示し、高速移動中に草が突然現れることもありません。"
+msgstr "「地面」が「絵画調」なら手描きの地面に3Dの草むら・低木・草の葉を追加。オフ（初期設定）では手描きの地面だけを表示し、高速移動中も草が突然現れない。"
 
 msgid "GROUND DETAIL"
 msgstr "地面の細部"
 
 msgid "With GROUND PAINTERLY: something every few hundred metres so the land isn't empty: boulders (more on the hills), old fences, dry-stone walls, stumps and logs, roadside shrines and jizo, signposts, utility poles, a broken-down car, ruined walls. Each one dissolves in and out with distance (no pop-in). Looks only: nothing to collide with. Small GPU cost."
-msgstr "「地面」が「絵画調」のとき、風景が単調にならないよう数百mごとに小物を置きます。丘に多い大岩のほか、古い柵、空積みの石垣、切り株や丸太、道端の祠や地蔵、道標、電柱、故障車、崩れた壁などです。距離に応じて徐々に現れたり消えたりします。見た目だけで衝突判定はありません。GPU負荷はわずかです。"
+msgstr "「地面」が「絵画調」なら数百mごとに小物を配置。丘の大岩、古い柵、空積みの石垣、切り株や丸太、道端の祠や地蔵、道標、電柱、故障車、崩れた壁などが距離に応じて徐々に現れたり消えたりする。見た目のみで衝突判定なし。GPU負荷はわずか。"
 
 msgid "The look of the land itself (graphics layer 1). CLASSIC: the original. PAINTERLY: the same land repainted by hand: painted grass with straw tones, warm brown earth, soft brushwork and soft blends between them (no camo blotches, no pixel noise), an overgrown old country road. Paint only: the ground's shape and everything on it are the same. Next to no GPU cost."
-msgstr "地面そのものの見た目を決める第1レイヤーです。「従来式」は元の表示です。「絵画調」は同じ地形を手描きで塗り直し、わら色の混じる草地と暖かな茶色の土を柔らかな筆致でなじませます。迷彩のようなまだら模様やドットのざらつきはなく、古い田舎道には草が生い茂ります。地形や地上にあるものは変わりません。GPU負荷はほぼありません。"
+msgstr "地面の描画（第1レイヤー）。「従来式」は元の表示。「絵画調」はわら色の混じる草地と暖かな茶色の土を柔らかな筆致でなじませる。迷彩のようなまだら模様やドットのざらつきが消え、古い田舎道に草が茂る。地形や地上の物は変わらない。GPU負荷はごくわずか。"
 
 msgid "TREES"
 msgstr "樹木"
 
 msgid "The look of the trees (graphics). CLASSIC: the original. PAINTERLY: hand-painted cedars, broadleaf trees, pines and bamboo built from painted leafy cards, softly lit, swaying in the wind; far off each turns into one painted card in the same spot, and further still melts into the painted forest. Looks only: the same trees in the same places, stopping rounds the same. Small GPU cost."
-msgstr "樹木の見た目を設定します。「従来式」は元の表示です。「絵画調」は手描きの葉を貼った平面を組み合わせ、杉、広葉樹、松、竹が柔らかな光を受けて風に揺れます。遠くでは同じ位置にある1枚の絵に切り替わり、さらに離れると背景の森に溶け込みます。木の位置も弾を遮る効果も変わりません。GPU負荷はわずかです。"
+msgstr "「従来式」は元の表示。「絵画調」は手描きの葉を貼った平面を組み合わせ、杉・広葉樹・松・竹が柔らかな光を受けて風に揺れる。遠くでは同じ位置の1枚絵に切り替わり、さらに離れると背景の森に溶け込む。木の位置も弾を遮る効果も同じ。GPU負荷はわずか。"
 
 msgid "STREET TREES"
 msgstr "街路樹"
 
 msgid "The trees along a city's streets, close to (KUNIHARA's cities for now). DETAILED: full trees with every branch and leaf modelled, a few willows, cedars and red maples among them, simpler at range. LIGHT: the lighter trees with leaves on painted cards: far fewer triangles and about 150 MB less video memory. Looks only: the same trees in the same places. Next sortie. MODEL DETAIL on POTATO always stands the light ones."
-msgstr "市街地の街路樹を近くで見たときの表示です。現在は国原の市街地に適用されます。「詳細」は枝葉まで立体的に作った木で、柳、杉、紅葉したカエデも少し混じります。遠くでは簡略化します。「ライト」は平面に葉を描いた木で、三角形の数が大幅に減り、ビデオメモリ使用量も約150 MB減ります。変わるのは見た目だけで、木の位置は同じです。次の出撃から反映されます。「モデルの精細度」が「最軽量」の場合は常に軽量版を使います。"
+msgstr "【次の出撃から】国原の市街地で近くの街路樹に適用。「詳細」は枝葉まで立体的に描き、柳・杉・紅葉したカエデも混じる。遠くでは簡略化。「ライト」は葉を描いた平面で三角形を大幅に減らし、ビデオメモリを約150 MB節約。木の位置は同じ。「モデルの精細度」が「最短」なら常に「ライト」。"
 
 msgid "DETAILED"
 msgstr "詳細"
@@ -12690,19 +12690,19 @@ msgid "ARMY & CIVILIAN MODELS"
 msgstr "軍・民間モデル"
 
 msgid "The soldiers, vehicle crews, civilians, army vehicles, evacuation ferries and landing craft. LIGHT: the simpler models, about half the triangles or fewer. DETAILED: the newer ones. Looks only. Next sortie. MODEL DETAIL on LOW or POTATO always uses the light ones."
-msgstr "兵士、車両乗員、民間人、軍用車両、避難用フェリー、上陸用舟艇の表示です。「ライト」は三角形の数をおよそ半分以下にした簡易モデル、「詳細」は新しいモデルを使います。見た目だけが変わり、次の出撃から反映されます。「モデルの精細度」が「低」か「最軽量」の場合は常に軽量版を使います。"
+msgstr "【次の出撃から】兵士・車両乗員・民間人・軍用車両・避難用フェリー・上陸用舟艇の見た目を変更。「ライト」は三角形を約半分以下に減らした簡易モデル、「詳細」は新しいモデル。「モデルの精細度」が「短」か「最短」なら常に「ライト」。"
 
 msgid "PROPS STYLE"
 msgstr "建物・小物のスタイル"
 
 msgid "Buildings and props (graphics layer 3). CLASSIC: the original. PAINTERLY: every house, barn, hangar, works, bridge, pylon, shrine and fence repainted from one hand-painted set (pale plaster, dark cedar, kawara and tin roofs, thatch, concrete, steel, vermilion shrine wood), soft warm sunlight and cool shade, and buildings fading smoothly between their levels of detail instead of popping. The same shapes; nothing else changes. Small GPU cost."
-msgstr "建物や小物を描く第3レイヤーです。「従来式」は元の表示です。「絵画調」は家、納屋、格納庫、工場、橋、鉄塔、神社、柵を共通の手描き素材で塗り直します。淡い漆喰、濃い杉材、瓦やトタンの屋根、茅葺き、コンクリート、鋼材、神社の朱塗りの木などに、暖かな日差しと涼しげな影を描きます。建物の精細度が切り替わるときも滑らかに移行します。形状などは変わりません。GPU負荷はわずかです。"
+msgstr "建物と小物の描画（第3レイヤー）。「従来式」は元の表示。「絵画調」は家・納屋・格納庫・工場・橋・鉄塔・神社・柵を共通の手描き素材で塗り直す。淡い漆喰、濃い杉材、瓦・トタン・茅葺きの屋根、コンクリート、鋼材、神社の朱塗りの木に暖かな日差しと涼しげな影を描く。建物の精細度も滑らかに切り替わる。形状は同じ。GPU負荷はわずか。"
 
 msgid "LOOK"
 msgstr "映像スタイル"
 
 msgid "One switch for every visual overhaul option. ORIGINAL: the look from before the overhaul (SKY / WEATHER FX LOW, ANIME LOOK OFF, MISSION STYLE CLASSIC, GROUND CLASSIC, TREES CLASSIC, PROPS STYLE CLASSIC, the original BETA, COCKPIT VIEW CLASSIC, SPEED SMEAR STRONG, SPEED FX OFF, HUD MODE FIGURE OFF). MAIN GRAPHICS: the game's look (the painterly ground, sky, trees and props, ground detail, no grass, the new BETA, cockpit and speed FX). Anything changed after reads EXPERIMENTAL. Not here: the terrain version and the landmarks, which are the game's world (the host's in multiplayer), not per-player graphics."
-msgstr "映像の刷新に関する項目を一括で切り替えます。「オリジナル」は刷新前の表示で、「空・天候エフェクト」は「低」、「アニメ調」はオフ、「任務の描画スタイル」「地面」「樹木」「建物・小物のスタイル」は「従来式」、BETAは旧版、「コックピット視点」は「従来式」、「高速時の残像」は「強」、「速度演出」と「HUDの機動状態表示」はオフです。「標準グラフィック」は現在のゲームの表示で、地面、空、樹木、建物・小物は絵画調、地面の細部はオン、草はオフ、BETA、コックピット視点、速度演出は新版です。後から個別に変えると「試験設定」と表示されます。地形のバージョンとランドマークは全員が共有するゲーム世界の設定で、マルチプレイではホストが決めるため、ここには含まれません。"
+msgstr "映像の刷新項目を一括変更。「オリジナル (旧版)」は空・天候エフェクトが低、アニメ調はオフ。任務の描画スタイル・地面・樹木・建物と小物・コックピット視点は従来式、BETAは旧版、高速時の残像は強、速度演出とHUDの機動状態表示はオフ。「標準グラフィック」は地面・空・樹木・建物と小物が絵画調で地面の細部はオン、草はオフ。BETA・コックピット視点・速度演出は新版。個別変更後は「試験設定 (混在)」と表示。BETAの外観変更は要再起動。地形のバージョンとランドマークは全員共通で、マルチではホストが設定。"
 
 msgid "MAIN GRAPHICS"
 msgstr "標準グラフィック"
@@ -12717,7 +12717,7 @@ msgid "STYLE OPTIONS"
 msgstr "スタイル設定"
 
 msgid "SIMPLE: just LOOK. ADVANCED: every look and style layer under it, for experimenting (MAIN GRAPHICS is the game's look; anything else reads EXPERIMENTAL). The performance options on the left always show."
-msgstr "「簡易」では「映像スタイル」だけを表示します。「詳細」では各スタイルや描画レイヤーを個別に試せます。「標準グラフィック」が現在のゲームの表示で、個別に変更すると「試験設定」と表示されます。左側のパフォーマンス設定は常に表示されます。"
+msgstr "「簡易」は「映像スタイル」のみ。「詳細」は各スタイルと描画レイヤーを個別に調整可能。「標準グラフィック」から変更すると「試験設定 (混在)」と表示。左のパフォーマンス設定は常時表示。"
 
 msgid "SIMPLE"
 msgstr "簡易"
@@ -12729,13 +12729,13 @@ msgid "BETA LOOK"
 msgstr "BETAの外観"
 
 msgid "NEW: the overhauled BETA (models, skin, motion). ORIGINAL: as they were before the overhaul. Takes effect the next time the game starts."
-msgstr "「新規」はモデル、表皮、動きを刷新したBETA、「オリジナル」は刷新前のBETAです。次回のゲーム起動時に反映されます。"
+msgstr "【要再起動】「新規」はモデル・表皮・動きを刷新したBETA。「オリジナル」は刷新前の姿。"
 
 msgid "TONEMAP (TRIAL)"
 msgstr "トーンマッピング (試験版)"
 
 msgid "A test grade: AGX swaps the filmic tonemap for AgX, with slightly cooler shadows and warmer highlights (the sand). Only with SKY / WEATHER FX MEDIUM or HIGH. OFF is the game's look. No cost."
-msgstr "色調補正の試験設定です。「AGX」はフィルミックからAgXに切り替え、影を少し寒色に、砂地などの明るい部分を少し暖色にします。「空・天候エフェクト」が「中」か「高」のときだけ有効です。オフが通常の表示です。処理負荷は増えません。"
+msgstr "色調補正の試験機能。「AGX」はフィルミックからAgXに切り替え、影をやや寒色に、砂地などの明るい部分をやや暖色にする。「空・天候エフェクト」が「中」以上で有効。オフで通常表示。追加負荷なし。"
 
 msgid "AGX"
 msgstr "AGX"
@@ -12744,19 +12744,19 @@ msgid "FPS COUNTER"
 msgstr "FPSカウンター"
 
 msgid "A corner readout: FPS and frame time; DETAILED adds the CPU / GPU breakdown. In the base, F11 turns it on / off."
-msgstr "画面の隅にFPSと1フレームの処理時間を表示します。「詳細」ではCPUとGPUの内訳も表示します。基地ではF11で表示を切り替えられます。"
+msgstr "画面隅にFPSとフレーム時間を表示。「詳細」でCPU・GPUの内訳を追加。基地ではF11で切り替え。"
 
 msgid "HUD MODE FIGURE"
 msgstr "HUDの機動状態表示"
 
 msgid "The little TSF hologram beside the SPEED readout: walking, on the jump units, NOE, HAF, down, on foot at a glance. Next to no cost."
-msgstr "速度計の横に小さな戦術機のホログラムを表示します。歩行中、跳躍ユニット使用中、NOE、HAF、転倒中、降機中の状態がひと目で分かります。負荷はほぼありません。"
+msgstr "速度計の横に小さな戦術機のホログラムを表示。歩行・跳躍ユニット使用・NOE・HAF・転倒・降機中の状態がひと目で分かる。負荷はごくわずか。"
 
 msgid "HUD DAMAGE DISPLAY"
 msgstr "HUDの損傷表示"
 
 msgid "The damage box (bottom right). HOLOGRAM: your own machine as a small turning hologram, each part cyan, amber, red or gone, and a hard hit called out on it (the part, what's left of it). CLASSIC: the flat FRONT / REAR diagram. AUTO: the hologram, CLASSIC on POTATO. The hologram costs a small render 15 times a second."
-msgstr "右下の損傷表示です。「ホログラム」は自機を小さな回転ホログラムで表示し、各部の状態を水色、黄橙色、赤、消失で示します。大きな被害を受けると損傷部位と残りの耐久度も表示します。「従来式」は前面と背面の平面図です。「自動」は通常ホログラムを使い、「最軽量」では従来式になります。ホログラムは小さな映像を毎秒15回描画します。"
+msgstr "右下の損傷表示。「ホログラム」は回転する自機の各部を水色・黄橙色・赤・消失で示し、大きな被害を受けると損傷部位と残り耐久度も表示。「従来式」は前面と背面の平面図。「自動」は通常ホログラムを使い、「最軽量」では従来式を使用。ホログラムは毎秒15回描画。"
 
 msgid "HOLOGRAM"
 msgstr "ホログラム"
@@ -12765,7 +12765,7 @@ msgid "HUD STYLE"
 msgstr "HUDスタイル"
 
 msgid "How the HUD is laid out. STANDARD: as ever. RING SIGHT, in third person only: a big ring round the reticle, SPEED and ALTITUDE as scrolling tapes left and right of your machine, four weapon panels bottom left and right, the radar top left and the damage display top right. LORE, in the cockpit and in third person: the same places dressed as a TSF's own display: teal flight brackets, a lower compass, stepped armament panels and one detailed contact at a time. In VR this is VR's own choice, LORE to begin with."
-msgstr "HUDの配置を設定します。「標準」は従来どおりです。「環状照準器」は三人称視点専用で、照準標を大きな円で囲み、機体の左右には目盛りが流れる速度計と高度計、左右下部に計4枚の兵装パネル、左上にレーダー、右上に損傷表示を置きます。「設定準拠」はコックピット視点と三人称視点で使えます。同じ配置を戦術機の表示装置風に仕上げ、青緑色の飛行指標、下部の方位計、階段状の兵装パネルを備え、探知目標の詳細は1件ずつ表示します。VRでは別に設定でき、初期設定は「設定準拠」です。"
+msgstr "「標準」は従来の配置。「環状照準器」は三人称視点専用。照準標を大きな円で囲み、機体の左右に目盛りが流れる速度計と高度計、左右下部に計4枚の兵装パネル、左上にレーダー、右上に損傷表示を配置。「設定準拠」はコックピット視点と三人称視点に対応。同じ配置で青緑の飛行指標・下部の方位計・階段状の兵装パネルを使い、探知目標の詳細は1件ずつ表示。VRは別設定で、初期値は「設定準拠」。"
 
 msgid "RING SIGHT"
 msgstr "環状照準器"
@@ -12774,7 +12774,7 @@ msgid "RENDER THREAD"
 msgstr "描画スレッド"
 
 msgid "SEPARATE (the default): the renderer runs on its own CPU thread, drawing one frame while the game works out the next: far more frames on most PCs, most of all when the CPU is the limit. The BETA, the army, the defences and effects then move at the game's 60 Hz step instead of being smoothed between steps (only visible above 60 fps). SINGLE: everything on one thread, the old way. The engine calls SEPARATE experimental."
-msgstr "初期設定の「分離」では専用のCPUスレッドで描画しながら、ゲーム側で次のフレームを計算します。多くのPCでフレームレートが大幅に上がり、特にCPUが性能の限界を決めている場合に効果的です。BETA、軍部隊、防衛設備、エフェクトはゲームの更新周期である60 Hzで動き、更新の合間の動きは補間しません。違いが見えるのは60 FPSを超える場合だけです。「単一」は従来どおりすべてを1つのスレッドで処理します。ゲームエンジンでは「分離」は試験機能扱いです。"
+msgstr "「分離」（初期設定・試験機能）は描画と次フレームの計算を並行処理。多くのPCでFPSが大きく向上し、特にCPUの負荷が高いときに有効。BETA・軍部隊・防衛設備・エフェクトは60 Hz更新で補間なし。見た目に差が出るのは60 FPS超。「単一」は従来の1スレッド処理。"
 
 msgid "SINGLE"
 msgstr "単一"
@@ -12786,7 +12786,7 @@ msgid "RENDERER"
 msgstr "レンダラー"
 
 msgid "Which part of your graphics driver draws the game. DIRECTX 12: the default. VULKAN: the old default, try it if DirectX 12 gives you trouble. It crashes on some AMD cards while a mission loads. The first load after changing it takes longer."
-msgstr "ゲームの描画に使うグラフィックAPIを選びます。初期設定はDirectX 12です。DirectX 12で問題が起きる場合は、以前の初期設定だったVulkanをお試しください。ただし、一部のAMD製グラフィックカードではVulkanで任務を読み込む際にクラッシュします。変更後の初回読み込みには時間がかかります。"
+msgstr "標準はDirectX 12。不具合があれば旧標準のVulkanに切り替え可能。ただし、一部のAMD製GPUではVulkanで任務の読み込み中にクラッシュする。変更後の初回読み込みは長め。"
 
 msgid "VULKAN"
 msgstr "Vulkan"
@@ -12917,28 +12917,28 @@ msgid ""
 msgstr ""
 "左右キー：変更    Enter / クリック：次へ    右クリック /「<」：1つ戻る\n"
 "Esc：閉じる    出撃中はF6で次のプリセット、Shift+F6で1つ前へ\n"
-"設定は変更のたびに保存されます。マルチプレイでは自分のPCにのみ適用されます。"
+"変更のたびに自動保存。マルチでは自分のPCにのみ適用。"
 
 msgid "AUTO-CONFIGURE (A 4 MINUTE TEST FLIGHT)"
 msgstr "自動設定 (4分間のテスト飛行)"
 
 #, c-format
 msgid "RESTART  <  %s  >"
-msgstr "再起動  <  %s  >"
+msgstr "要再起動  <  %s  >"
 
 #, c-format
 msgid "%s: %s. Click a preset, or use left / right. It sets the GPU and CPU options on the left (not the models, the motion effects or RENDER THREAD); change any of them and it reads CUSTOM."
-msgstr "%s：%s。プリセットをクリックするか、左右キーで選んでください。左側のGPUとCPUの設定が変わります。モデル、動きのエフェクト、描画スレッドは対象外です。対象の項目を個別に変えると「カスタム」と表示されます。"
+msgstr "%s：%s。クリックか左右キーでプリセットを選択。左側のGPU・CPU設定が変わる。モデル・動きのエフェクト・描画スレッドは対象外。個別に変更すると「カスタム」と表示。"
 
 msgid "  Applies at once."
 msgstr "  すぐに反映されます。"
 
 #, c-format
 msgid "  Applies the next time the game starts (running now: %s)."
-msgstr "  次回のゲーム起動時に反映されます (現在は%sで動作中)。"
+msgstr "  【要再起動】現在は%sで動作中。"
 
 msgid "OPENGL, as this graphics card can start neither"
-msgstr "このグラフィックカードではどちらも起動できないためOpenGL"
+msgstr "OpenGL（このGPUではDirectX 12もVulkanも起動不可）"
 
 msgid "HOME"
 msgstr "HOME"
@@ -15687,8 +15687,8 @@ msgid ""
 "Click a binding (or Enter on it), then press the key or mouse button for it: Esc cancels.  Right-click a binding: clear it.\n"
 "Saved as you go, on this PC only (multiplayer: your controls only).  Esc, F12 (screenshot) and Delete (bug report) are fixed."
 msgstr ""
-"変更する欄をクリック（または選択してEnter）し、割り当てるキーかマウスボタンを押します。Escでキャンセル、欄を右クリックで割り当てを解除します。\n"
-"変更はその都度このPCにのみ保存されます（マルチプレイでも自分の操作にのみ適用）。Esc、F12（スクリーンショット）、Delete（不具合報告）は固定です。"
+"変更する欄をクリック（または選択してEnter）し、割り当てるキーかマウスボタンを押す。Escでキャンセル、欄を右クリックで割り当て解除。\n"
+"変更のたびにこのPCにのみ保存。マルチでは自分の操作にのみ適用。Esc・F12（スクリーンショット）・Delete（不具合報告）は変更不可。"
 
 msgid "ACTION"
 msgstr "操作"
@@ -19134,20 +19134,20 @@ msgid ""
 "The graphics preset (POTATO to NATIVE), every picture option, the window, the FPS cap and the FPS counter.\n"
 "F6 cycles the presets in a mission too."
 msgstr ""
-"グラフィックのプリセット（最軽量～ネイティブ）、各画質項目、ウィンドウ、FPS上限とFPS表示を設定します。\n"
-"任務中もF6でプリセットを切り替えられます。"
+"画質プリセット（最軽量～ネイティブ）・各画質項目・ウィンドウ・FPS上限とFPS表示を設定。\n"
+"任務中もF6でプリセットを切り替え可能。"
 
 msgid "CONTROLS"
 msgstr "操作"
 
 msgid "Every key and mouse button: click one, then press the new one (the mouse's side buttons too)."
-msgstr "各キーとマウスボタンの割り当てを変更します。変更する項目をクリックし、新しく割り当てるキーやボタンを押してください。マウスのサイドボタンも使えます。"
+msgstr "変更する項目をクリックし、新しく割り当てるキーかマウスボタンを押す。マウスのサイドボタンにも対応。"
 
 msgid "RESET TO DEFAULTS"
 msgstr "初期設定に戻す"
 
 msgid "Every setting back to how it was when you first started the game. It asks first."
-msgstr "すべての設定を初回起動時の状態に戻します。実行前に確認画面が表示されます。"
+msgstr "実行前に確認画面を表示し、設定を初回起動時の状態に戻す。"
 
 msgid "// RESET TO DEFAULTS"
 msgstr "// 初期設定に戻す"
@@ -21422,7 +21422,7 @@ msgid "// CONTROLLER BUTTONS"
 msgstr "// コントローラーのボタン"
 
 msgid "Pick a row, then press the button for it. START leaves it as it was. The sticks are set: one moves, one aims."
-msgstr "行を選び、割り当てたいボタンを押します。STARTで変更せずに戻ります。スティックは移動と照準に固定されています。"
+msgstr "行を選び、割り当てるボタンを押す。STARTで変更せずに戻る。スティックは移動と照準に固定。"
 
 msgid "ALL BACK TO DEFAULT"
 msgstr "すべて初期設定に戻す"
@@ -24527,7 +24527,7 @@ msgid "AUDIO"
 msgstr "音声"
 
 msgid "Volume, music, voices and subtitles."
-msgstr "音量、音楽、ボイス、字幕を設定します。"
+msgstr "音量・音楽・ボイス・字幕を設定。"
 
 msgid "VOLUME"
 msgstr "音量"
@@ -24545,7 +24545,7 @@ msgid "GAMEPLAY"
 msgstr "ゲームプレイ"
 
 msgid "The game's language, the HUD's style and size, the cockpit, your TSF, flight aids and the base's second flight."
-msgstr "言語、HUDのスタイルとサイズ、管制ユニット、搭乗する戦術機、操縦支援、基地の第2小隊を設定します。"
+msgstr "言語・HUDのスタイルとサイズ・管制ユニット・搭乗機・操縦支援・基地の第2小隊を設定。"
 
 msgid "LANGUAGE"
 msgstr "言語"
@@ -24563,13 +24563,13 @@ msgid "THE BASE"
 msgstr "基地"
 
 msgid "Field of view and camera shake. The speed effects are on the GRAPHICS page."
-msgstr "視野角とカメラの揺れを設定します。速度演出は「グラフィック」で設定できます。"
+msgstr "視野角とカメラの揺れを調整。速度演出は「グラフィック」で設定。"
 
 msgid "AESTHETICS"
 msgstr "外観と演出"
 
 msgid "How your TSF looks and moves. Looks only: nothing here changes how it flies or fights."
-msgstr "戦術機の見た目や動きを設定します。飛行性能や戦闘能力には影響しません。"
+msgstr "戦術機の外観や動きを変更。飛行性能や戦闘能力には影響なし。"
 
 msgid "POSES"
 msgstr "姿勢"
@@ -24581,7 +24581,7 @@ msgid "MOD SETTINGS"
 msgstr "MOD設定"
 
 msgid "Xinba's tech tree and lighting, and the settings of the mods you have on."
-msgstr "Xinbaの技術ツリーや照明、現在有効なMODを設定します。"
+msgstr "Xinbaの技術ツリーと照明、有効にしたMODの設定。"
 
 msgid "XINBA'S MOD"
 msgstr "XinbaのMOD"
@@ -24590,7 +24590,7 @@ msgid "CONTROLLER"
 msgstr "コントローラー"
 
 msgid "Untested: here for you to experiment with. The sticks, and which button does what."
-msgstr "動作未検証の試験機能です。スティックの設定やボタンの割り当てを試せます。"
+msgstr "スティックの設定とボタンの割り当て。試験機能のため動作未検証。"
 
 msgid "BUTTONS"
 msgstr "ボタン"
@@ -24599,7 +24599,7 @@ msgid "AI CHAT"
 msgstr "AIチャット"
 
 msgid "Optional: your own AI service (OpenRouter, Ollama or another) for talking to the characters in the base."
-msgstr "任意でOpenRouterやOllamaなどのAIサービスを設定し、基地のキャラクターと会話できます。"
+msgstr "任意のAIサービス（OpenRouter、Ollamaなど）を設定して基地のキャラクターと会話。"
 
 msgid "JA + EN"
 msgstr "日本語 + 英語"
@@ -24635,7 +24635,7 @@ msgid "TYPE-89 KAGEROU (OLD TEST)"
 msgstr "89式陽炎（旧試験版）"
 
 msgid "Restart the game after changing it. In multiplayer everyone may need the same setting."
-msgstr "変更後はゲームを再起動してください。マルチプレイでは全員が同じ設定にする必要がある場合があります。"
+msgstr "【要再起動】マルチでは全員が同じ設定にする必要がある場合あり。"
 
 msgid "  (RESTART)"
 msgstr "  （要再起動）"
@@ -24651,44 +24651,44 @@ msgid "MASTER VOLUME"
 msgstr "マスター音量"
 
 msgid "Everything: music, voices, guns, the base."
-msgstr "音楽、ボイス、砲声、基地の音など、すべての音量を調整します。"
+msgstr "音楽・ボイス・砲声・基地の環境音を含む全体の音量。"
 
 msgid "MUSIC VOLUME"
 msgstr "音楽の音量"
 
 msgid "Just the music, under the master volume: the title, the missions, the base's jukebox, the story scenes."
-msgstr "マスター音量に対して、タイトル、任務、基地のジュークボックス、物語の各場面で流れる音楽の音量を調整します。"
+msgstr "タイトル、任務、基地のジュークボックス、物語で流れるBGMの音量。"
 
 msgid "VOICE VOLUME"
 msgstr "ボイスの音量"
 
 msgid "Just the voices, under the master volume: the radio, the briefings, the story, the base and your TSF's computer."
-msgstr "マスター音量に対して、無線、ブリーフィング、物語、基地、戦術機のコンピューターのボイス音量を調整します。"
+msgstr "無線、ブリーフィング、物語、基地、機体コンピューターのボイス音量。"
 
 msgid "BASE PA VOLUME"
 msgstr "基地内放送の音量"
 
 msgid "Just the loudspeaker announcements around the base, under the voice volume."
-msgstr "ボイスの音量に対して、基地内のスピーカーから流れる放送の音量を調整します。"
+msgstr "基地内のスピーカーから流れる放送の音量。ボイス音量に連動。"
 
 msgid "EFFECTS VOLUME"
 msgstr "効果音の音量"
 
 msgid "Everything that isn't music, a voice or an alert, under the master volume: guns, engines, explosions, the BETA, the base."
-msgstr "マスター音量に対して、砲声、エンジン音、爆発音、BETAや基地の音など、音楽・ボイス・警報以外の音量を調整します。"
+msgstr "砲声・エンジン音・爆発音・BETAや基地の環境音など、音楽・ボイス・警報以外の音量。"
 
 msgid "ALERTS VOLUME"
 msgstr "警報の音量"
 
 msgid "Just your TSF's warnings, under the master volume: the laser alarm, Destroyer-class charges, missile locks, the self-destruct and the system beeps."
-msgstr "マスター音量に対して、戦術機の警告音だけを調整します。光線照射、突撃級の突進、ミサイルのロック、自爆の警報やシステムの電子音が対象です。"
+msgstr "光線照射、突撃級の突進、ミサイルロック、自爆の警報と機体の電子音。"
 
 msgid "OFF: no music anywhere. Everything else sounds the same."
-msgstr "オフにすると、どこでも音楽が流れなくなります。それ以外の音は変わりません。"
+msgstr "オフで全場面のBGMを停止。他の音はそのまま。"
 
 #, c-format
 msgid "MY MUSIC: your own songs, in a sortie and at the base; only you hear them. %s: the radio show, at the base only. Story scenes keep their own music. [%s] changes it in the game."
-msgstr "「マイミュージック」では、出撃中も基地でも自分だけに手持ちの曲が流れます。「%s」では基地でのみラジオ番組が流れます。物語の各場面では専用の音楽が流れます。ゲーム中は[%s]で切り替えられます。"
+msgstr "「マイミュージック」は出撃中と基地で自分にだけ手持ちの曲を再生。「%s」は基地でのみラジオ番組を放送。物語の場面では専用の音楽を再生。ゲーム中は[%s]で切り替え。"
 
 msgid " (NO SONGS)"
 msgstr " （曲なし）"
@@ -24698,25 +24698,25 @@ msgstr "マイミュージックの再生順"
 
 #, c-format
 msgid "SHUFFLE: your songs in a random order. IN ORDER: by file name. [%s] skips to the next song."
-msgstr "「シャッフル」ではランダムに、「順番に再生」ではファイル名順に再生します。[%s]で次の曲に進みます。"
+msgstr "「シャッフル」はランダム順、「順番に再生」はファイル名順。[%s]で次の曲へ。"
 
 msgid "OPEN MY MUSIC FOLDER"
 msgstr "マイミュージックのフォルダーを開く"
 
 msgid "The user-dropbox folder. Put MP3, OGG or WAV files in it; the game finds them while it runs."
-msgstr "user-dropboxフォルダーにMP3、OGG、WAVファイルを入れてください。ゲームの起動中でも追加した曲を検出します。"
+msgstr "user-dropbox フォルダーにMP3・OGG・WAVファイルを追加すると、ゲームの起動中でも自動で検出。"
 
 msgid "SCOOTER STYLE METER"
 msgstr "スクーターのスタイルゲージ"
 
 msgid "On the W.E.E.V. scooter: the style meter (tricks and drifts fill it, it drains, and it multiplies your points), the score and your best this session. OFF hides them; points are still counted.  Applies at once."
-msgstr "W.E.E.V.スクーターに乗ると、スタイルゲージ、得点、今回のセッションの最高得点が表示されます。ゲージはトリックやドリフトでたまり、時間とともに減少します。たまるほど得点倍率が上がります。オフにすると表示は消えますが、得点は集計されます。すぐに反映されます。"
+msgstr "W.E.E.V.スクーターのスタイルゲージ・得点・今回のセッションの最高得点を表示。トリックやドリフトでゲージがたまるほど得点倍率が上がり、時間とともにゲージが減る。「非表示」でも得点は集計。"
 
 msgid "VOICE ACTING"
 msgstr "セリフの音声"
 
 msgid "Every voice line: the radio, the briefings, the story, the base, the PA. OFF: no voices at all, only their text."
-msgstr "無線、ブリーフィング、物語、基地、基地内放送の全セリフが対象です。オフにすると音声が消え、文字だけになります。"
+msgstr "無線・ブリーフィング・物語・基地・基地内放送のセリフが対象。「オフ（文字のみ）」で全セリフの音声を停止。"
 
 msgid "OFF (TEXT ONLY)"
 msgstr "オフ（文字のみ）"
@@ -24725,7 +24725,7 @@ msgid "RADIO VOICES"
 msgstr "無線の音声"
 
 msgid "Your wing and the other flights talking on the radio in a sortie. OFF: you read it instead; briefings, story scenes and the base keep their voices."
-msgstr "出撃中の自部隊や他の小隊の無線音声です。オフにすると無線は文字だけになります。ブリーフィング、物語、基地では引き続き音声が流れます。"
+msgstr "「オフ（文字のみ）」で出撃中の自部隊・他小隊の無線を字幕だけに変更。ブリーフィング・物語・基地の音声はそのまま。「セリフの音声」がオフなら「オフ（ボイスなし）」と表示。"
 
 msgid "OFF (NO VOICE ACTING)"
 msgstr "オフ（ボイスなし）"
@@ -24734,7 +24734,7 @@ msgid "WINGMATE RADIO"
 msgstr "僚機の無線"
 
 msgid "SILENT: the AI pilots in your own flight say nothing on the radio in a sortie, no voice and no text. They fly and fight as ever. Not in story missions or the simulator."
-msgstr "「無線封止」にすると、出撃中は自分の小隊のAI衛士からの無線が音声も文字も届かなくなります。飛行や戦闘に影響はありません。ストーリー任務とシミュレーターでは無効です。"
+msgstr "「無線封止」で出撃中の自小隊のAI衛士の音声と字幕を停止。飛行・戦闘への影響なし。ストーリー任務とシミュレーターは対象外。"
 
 msgid "SILENT"
 msgstr "無線封止"
@@ -24743,92 +24743,92 @@ msgid "CP & OTHERS RADIO"
 msgstr "CP・他部隊の無線"
 
 msgid "SILENT: CP, the other flights and everyone else outside your own flight say nothing on the radio in a sortie, no voice and no text. Your orders still show on the objective. Not in story missions or the simulator."
-msgstr "「無線封止」にすると、出撃中はCPや他の小隊など、自分の小隊以外からの無線が音声も文字も届かなくなります。命令は引き続き任務目標に表示されます。ストーリー任務とシミュレーターでは無効です。"
+msgstr "「無線封止」で出撃中のCP・他小隊など、自小隊以外からの無線を音声・字幕ともに停止。命令は引き続き任務目標に表示。ストーリー任務とシミュレーターは対象外。"
 
 #, c-format
 msgid "Your TSF's own computer calling out flight modes, warnings and damage. [%s] switches it in a sortie."
-msgstr "戦術機のコンピューターが飛行モードや警告、損傷を音声で知らせます。出撃中は[%s]で切り替えられます。"
+msgstr "機体コンピューターが飛行モード・警告・損傷を音声で通知。出撃中は[%s]で切り替え。"
 
 msgid "COCKPIT VOICE"
 msgstr "管制ユニットの音声"
 
 msgid "The language your TSF's computer speaks. On JAPANESE, a modded TSF may bring its own.  Applies at once."
-msgstr "戦術機のコンピューターが話す言語です。「日本語」ではMODの機体が専用音声を使う場合があります。すぐに反映されます。"
+msgstr "機体コンピューターの音声言語。「日本語」ではMOD機が専用音声を使う場合あり。"
 
 msgid "MODE CALLOUTS IN 3RD PERSON"
 msgstr "三人称視点でのモード読み上げ"
 
 msgid "The system voice calling NOE, jump, walk and HAF mode in the third-person views too. The cockpit always has them."
-msgstr "三人称視点でもNOE・跳躍・歩行・HAFの各モードをシステム音声で知らせます。コックピット視点では常に読み上げます。"
+msgstr "三人称視点でもNOE・跳躍・歩行・HAFの各モードを音声で通知。コックピット視点では常に読み上げる。"
 
 msgid "The language of the game's text; the voices stay as they are. A translation (a .po file) put in the user-dropbox folder beside the game shows up here."
-msgstr "ゲーム内の表示言語です。音声は変わりません。ゲーム本体と同じ場所にあるuser-dropboxフォルダーに翻訳ファイル（.po）を入れると、ここに表示されます。"
+msgstr "表示言語のみ変更。音声はそのまま。ゲーム本体と同じ場所の user-dropbox に .po を入れると選択可能。"
 
 msgid "TRANSLATION CHECK"
 msgstr "翻訳チェック"
 
 msgid "For translators: how much of the game your .po file translates, and which lines have mistakes. Click it for the full list."
-msgstr "翻訳者向けの機能です。翻訳ファイル（.po）の翻訳率と誤りのある行を確認できます。クリックすると一覧が開きます。"
+msgstr "翻訳者向け。クリックで .po の翻訳率とエラー行を一覧表示。"
 
 msgid "CHECK FOR UPDATES"
 msgstr "アップデートを確認"
 
 msgid "When the game starts, it asks the server that keeps the game list for the newest version number, and says so on the main menu if yours is older."
-msgstr "起動時にゲーム一覧を管理するサーバーに最新のバージョン番号を問い合わせます。お使いのバージョンが古い場合はメインメニューでお知らせします。"
+msgstr "起動時にゲーム一覧サーバーへ最新版を問い合わせ、更新があればメインメニューに表示。"
 
 msgid "SUBTITLES"
 msgstr "字幕"
 
 msgid "The language the voice lines are written in on screen."
-msgstr "音声付きのセリフを画面に表示する際の言語です。"
+msgstr "音声付きの台詞に使う字幕の言語。"
 
 msgid "The size of the HUD, the menus and the base's text. At 100% it grows with the window above 1080p, so it looks the same size at 4K. A small window may have no room for a bigger one."
-msgstr "HUD、メニュー、基地内の文字の大きさです。100%にすると、1080pを超えた分はウィンドウに合わせて拡大され、4Kでも同じ大きさに見えます。ウィンドウが小さいと拡大できない場合があります。"
+msgstr "HUD・メニュー・基地内の文字の大きさ。100%では1080pを超えるとウィンドウに合わせて拡大し、4Kでも同じ大きさに見える。小さなウィンドウでは拡大できない場合あり。"
 
 msgid "TSF MODEL"
 msgstr "戦術機の機種"
 
 msgid "The machine you fly. The hangar's LOADOUT has it too, with its paint and weapons."
-msgstr "搭乗する機体を選びます。格納庫の「兵装」でも、塗装や武器と一緒に選べます。"
+msgstr "搭乗機を選択。格納庫の「兵装」でも塗装や武器と一緒に選択可能。"
 
 msgid "FLIGHT PLAN"
 msgstr "飛行計画"
 
 msgid "The briefed route: a green trail of chevrons in the world and a line on the minimap."
-msgstr "ブリーフィングで示された経路を、フィールド上では緑の矢印の列で、ミニマップでは線で表示します。"
+msgstr "ブリーフィングで示された経路を、フィールド上では緑の矢印の列、ミニマップでは線で表示。"
 
 #, c-format
 msgid "Near your flight, the TSF can hold its place in the formation for you. [%s] locks on and off in a sortie."
-msgstr "小隊の近くで、自機が編隊内の位置を自動で維持します。出撃中は[%s]で固定と解除を切り替えられます。"
+msgstr "小隊の近くでは自機が編隊内の位置を自動で維持。出撃中は[%s]で固定・解除。"
 
 #, c-format
 msgid "STANDARD: let go of the keys and the TSF brakes itself. FOREFRONT: it coasts on and leans into its thrust. [%s] switches it in a sortie."
-msgstr "「標準」ではキーを離すと機体が自動で減速します。「フォアフロント」では慣性で進み、推力をかける方向に機体を傾けます。出撃中は[%s]で切り替えられます。"
+msgstr "「標準」はキーを離すと自動で減速。「フォアフロント」は慣性で進み、推力をかける方向に機体を傾ける。出撃中は[%s]で切り替え。"
 
 msgid "AIR DRAG (TRIAL)"
 msgstr "空気抵抗（試験導入）"
 
 msgid "A trial (0.7.10). ON: in NOE each TSF's shape and what it carries set its drag: the chunky F-4 or a shield and pylon guns top out slower and coast down sooner, the slim Shiranui goes faster. A sideways slide you aren't pushing bleeds off harder, so a skid or a turn-round is shorter and easier to judge; A / D and the dodges keep their reach. OFF: as before.  Applies at once."
-msgstr "0.7.10の試験機能です。オンにすると、NOE飛行時の空気抵抗が機体の形状と装備で変わります。大柄なF-4や盾・肩部砲を搭載した機体は最高速度が低く、惰性で進むときも早く減速します。細身の不知火はより高速で飛べます。横方向に推力をかけていないときは横滑りが収まりやすく、滑走や反転の距離が短くなって止まる位置を読みやすくなります。A / Dや回避の移動距離は変わりません。オフなら従来どおりです。すぐに反映されます。"
+msgstr "試験機能（0.7.10）。NOE飛行時の空気抵抗が機体形状と装備で変化。大柄なF-4や盾・兵装担架の火器を装備した機体は最高速度が低く、惰性での減速も早い。細身の不知火はより高速。横方向に推力をかけていないと横滑りが早く収まり、滑走・反転距離が縮んで停止位置を読みやすい。A / D移動や回避の距離は変わらない。オフで従来どおり。"
 
 msgid "SWORD EXT CAMERA"
 msgstr "抜刀時の機外カメラ"
 
 #, c-format
 msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [%s] takes EXT CAMERA ON and EXT CAMERA OFF.  Applies at once."
-msgstr "オンにすると、抜刀中は画面下部に機外視点を小さく表示します。オフ（既定）ではコックピット視点だけです。出撃中は戦術機のコンソール[%s]で EXT CAMERA ON または EXT CAMERA OFF を入力して切り替えられます。すぐに反映されます。"
+msgstr "抜刀中、画面下部に小さく機外映像を表示。オフ（初期設定）はコックピット視点のみ。出撃中は機体コンソール[%s]で EXT CAMERA ON または EXT CAMERA OFF を入力。"
 
 msgid "SWORD SOFT LOCK"
 msgstr "長刀のソフトロック"
 
 msgid "With the cut button held and the blade ready, the nearest BETA to your aim inside an Alt dash's reach is locked: the aim eases onto it and Alt + W dashes at it. OFF: no lock, the dash goes where the TSF faces.  Applies at once."
-msgstr "斬撃ボタンを押し続けて長刀を構えると、Altダッシュで届く範囲で照準に最も近いBETAをロックします。照準がゆっくり標的に合い、Alt + Wでその標的に向かってダッシュします。オフにするとロックせず、機体の正面にダッシュします。すぐに反映されます。"
+msgstr "斬撃ボタン長押しで長刀を構えると、Altダッシュの範囲内で照準に最も近いBETAをロック。照準が徐々に合い、Alt + Wで標的へ突進。オフではロックせず機体正面へ突進。"
 
 msgid "LOCK DASH CUT"
 msgstr "ロック中のダッシュ斬り"
 
 msgid "AUTO: after Alt + W at a locked BETA, the cut goes by itself as it comes into the blade's reach. MANUAL: the dash takes you there and you let the button go yourself.  Applies at once."
-msgstr "「自動」では、ロックしたBETAへAlt + Wでダッシュすると、間合いに入った瞬間に自動で斬りつけます。「手動」ではダッシュで接近した後、自分でボタンを離して斬ります。すぐに反映されます。"
+msgstr "ロックしたBETAへAlt + Wで接近。「自動」は間合いに入ると斬撃。「手動」はボタンを離して斬撃。"
 
 msgid "MANUAL"
 msgstr "手動"
@@ -24837,32 +24837,32 @@ msgid "JUMP SLASH ASSIST"
 msgstr "跳躍中の斬撃補助"
 
 msgid "In Jump Mode, lower normal sword swings for short BETA in front of you. Aim up to keep the cut high. Switch OFF for manual aim."
-msgstr "跳躍モードで正面に背の低いBETAがいると、通常の斬撃を低めに放ちます。高い位置を斬るには上を狙ってください。オフにすると手動で狙えます。"
+msgstr "跳躍モードで正面に背の低いBETAがいると、通常の斬撃を低めに放つ。高い位置を斬るには上を狙う。オフで手動照準。"
 
 msgid "AIM ASSIST"
 msgstr "照準補助"
 
 #, c-format
 msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [%s] takes AIM ASSIST ON and AIM ASSIST OFF.  Applies at once."
-msgstr "照準がBETAの近くにあると、各砲の射線をそのBETAに集中させます。「わずか」はごく小さなずれ、「中程度」は目に見えて外れる程度のずれを補正します。「大きめ」はスティック操作向けに、さらに広い範囲を補正します。弾のばらつきは変わりません。出撃中は戦術機のコンソール[%s]で AIM ASSIST ON または AIM ASSIST OFF を入力して切り替えられます。すぐに反映されます。"
+msgstr "照準付近のBETAに各砲の射線を集中。補正範囲は「わずか」「中程度」「大きめ」の順に拡大。スティック操作には「大きめ」を推奨。弾のばらつきは変わらない。出撃中は機体コンソール[%s]で AIM ASSIST ON または AIM ASSIST OFF を入力。"
 
 msgid "XINBA'S TECH TREE"
 msgstr "Xinbaの技術ツリー"
 
 msgid "Xinba's mod, built in: 45 more TSFs, 13 guns, missile racks and a research tree (F8 in the hangar). While it's on, the F-15J, Type-94, A-10 and AMWS-21 have to be researched too. Restart the game after changing it. In multiplayer everyone needs the same setting."
-msgstr "内蔵のXinba製MODです。戦術機45機種、火器13種、ミサイルラック、研究ツリー（格納庫でF8）を追加します。オンの間はF-15J、94式、A-10、AMWS-21にも研究が必要です。変更後はゲームを再起動してください。マルチプレイでは全員が同じ設定にする必要があります。"
+msgstr "【要再起動】Xinba製の内蔵MOD。戦術機45機種、火器13種、ミサイルラック、研究ツリー（格納庫でF8）を追加。オンではF-15J、94式、A-10、AMWS-21も研究が必要。マルチでは全員が同じ設定を使用。"
 
 msgid "XINBA'S LIGHTING"
 msgstr "Xinbaの照明"
 
 msgid "Xinba's sunlight, shadows and rain mist in missions. OFF: the game's own lighting, which runs faster. Picking a graphics preset sets this too: ON from MEDIUM up, OFF below. Alt+F7 switches it in a mission. How strong it is: F8 in the hangar.  Applies at once."
-msgstr "任務中の日差し、影、雨霧にXinbaの演出を使います。オフでは負荷の軽い本作標準の照明を使います。グラフィックのプリセットを選ぶと、この設定も「中」以上でオン、それ未満でオフになります。任務中にAlt+F7で切り替え、格納庫でF8を押すと強さを調整できます。すぐに反映されます。"
+msgstr "任務中の日差し・影・雨霧にXinbaの演出を使用。オフで負荷の軽い標準照明に戻る。グラフィックのプリセットを選ぶと「中」以上でオン、それ未満でオフ。任務中はAlt+F7で切り替え、格納庫ではF8で強さを調整。"
 
 msgid "  (NOT WITH THIS RENDERER)"
 msgstr "  （このレンダラーでは使用不可）"
 
 msgid "OFF: permadeath. A pilot who dies is gone, yours and your wingmates'. YOU ONLY, WINGMATES ONLY or EVERYONE: those who die in a mission are back alive at the base afterwards, and nobody can quite explain it. In multiplayer the host's setting counts, as it stood when the session was made."
-msgstr "オフでは、自分も僚機の衛士も死亡すると二度と戻りません。「自分のみ」「僚機のみ」「全員」のいずれかを選ぶと、対象の衛士が任務中に死亡しても、なぜか任務後には基地で生き返っています。理由は誰にもうまく説明できません。マルチプレイではセッション作成時のホストの設定が適用されます。"
+msgstr "オフでは自分も僚機の衛士も戦死すると戻らない。「自分のみ」「僚機のみ」「全員」で対象を選ぶと、任務中に戦死してもなぜか基地に生還している。理由は誰にも分からない。マルチではセッション作成時のホスト設定を適用。"
 
 #, c-format
 msgid "%s (HOST)"
@@ -24872,43 +24872,43 @@ msgid "POD: TURN THE SIDEARM ON YOURSELF"
 msgstr "脱出ポッド内で自分に銃口を向ける"
 
 msgid "ON: when BETA are breaking into your pod, you can turn your sidearm on yourself. It counts as the death that was coming, and nothing is shown. OFF: it's never offered. You can still draw and fire at the hatch."
-msgstr "オンにすると、BETAが脱出ポッドに侵入しかけたとき、自分に拳銃を向ける選択肢が出ます。そのまま襲われた場合と同じ死亡扱いになり、映像は表示されません。オフではこの選択肢は出ません。どちらでも拳銃を抜いてハッチに向けて撃てます。"
+msgstr "オンでBETAが脱出ポッドに侵入しかけたとき、自分に拳銃を向ける選択肢を追加。襲われた場合と同じ死亡扱いで、映像は表示されない。オフでも拳銃を抜いてハッチに向けて発砲可能。"
 
 msgid "FLIGHT 2 SORTIES"
 msgstr "第2小隊の出撃"
 
 msgid "How often the other flight of your wing goes out on sorties of its own, after yours. The MISSION BOARD's FLIGHT 2 tab shows how they did. In multiplayer the host's setting counts."
-msgstr "自分の出撃後、同じ部隊のもう一つの小隊が単独で出撃する頻度です。結果は作戦板の「第2小隊」タブで確認できます。マルチプレイではホストの設定が適用されます。"
+msgstr "自分の出撃後、同じ部隊の第2小隊が単独で出撃する頻度。結果は作戦板の「第2小隊」タブで確認。マルチではホストの設定を適用。"
 
 msgid "FLIGHT 2: ASK ME FIRST"
 msgstr "第2小隊の出撃前に確認"
 
 msgid "ON: you're asked before they go (SEND THEM / NOT THIS TIME on the FLIGHT 2 tab)."
-msgstr "オンにすると出撃前に確認を求められます。「第2小隊」タブで「出撃させる」か「今回は見送る」を選んでください。"
+msgstr "オンで第2小隊の出撃前に確認。「第2小隊」タブで「出撃させる」か「今回は見送る」を選択。"
 
 msgid "VIEW IN MULTIPLAYER"
 msgstr "マルチプレイの視点"
 
 msgid "For the games you host. ANY: every pilot switches views as they like (F3, F4). FIRST PERSON ONLY: everyone flies from the cockpit. THIRD PERSON ONLY: everyone flies from the outside views. The host's setting counts, as it stood when the session was made."
-msgstr "自分がホストのゲームに適用されます。「制限なし」では各衛士がF3、F4で視点を切り替えられます。「一人称視点のみ」では全員がコックピット視点、「三人称視点のみ」では全員が機外視点で操縦します。セッション作成時のホストの設定が適用されます。"
+msgstr "ホストがセッションを作成した時点の設定を全員に適用。「制限なし」は各自がF3・F4で切り替え。「一人称のみ」はコックピット視点、「三人称のみ」は機外視点に固定。"
 
 msgid "OTHER PLAYERS' DECALS"
 msgstr "他プレイヤーのデカール"
 
 msgid "The images other players have made for their TSFs. PRIVATE GAMES: shown in private and LAN games, hidden in games on the public server list. The built-in decals always show."
-msgstr "他のプレイヤーが戦術機用に作成した画像です。「非公開ゲーム」では非公開ゲームとLAN内のゲームで表示し、公開サーバー一覧に載るゲームでは非表示にします。内蔵デカールは常に表示されます。"
+msgstr "他のプレイヤーが戦術機用に作成した画像の表示範囲。「非公開ゲーム」では非公開・LANのゲームでのみ表示し、公開サーバー一覧に載るゲームでは非表示。内蔵デカールは常に表示。"
 
 msgid "OTHER PLAYERS' PICTURES"
 msgstr "他プレイヤーの顔画像"
 
 msgid "The pictures other players chose for their pilots (MODS > CUSTOM PILOTS), on the radio and in the base. HIDDEN: none are taken, their usual faces show. Back to SHOWN: from your next time in the base."
-msgstr "他のプレイヤーが「MOD」>「カスタム衛士」で選んだ画像を、無線と基地で表示します。「非表示」では画像を受信せず、通常の顔を表示します。「表示」に戻すと、次に基地に入ったときから反映されます。"
+msgstr "他のプレイヤーが「MOD」>「カスタム衛士」で選んだ画像を無線と基地で表示。「非表示」では画像を受信せず通常の顔を使用。「表示」に戻すと次に基地に入ったときから反映。"
 
 msgid "S RETRO POSE"
 msgstr "Sキー逆噴射時の姿勢"
 
 msgid "ON: thrusting backwards, the jump units swing round and brake with their main nozzles. OFF: the original pose, with small jets out of their tops. F-4, F-15 and Type-94.  Applies at once."
-msgstr "オンにすると、後方への推力をかけたときに跳躍ユニットが回転し、主ノズルで制動します。オフでは従来の姿勢で上部の小型噴射口を使います。対象はF-4、F-15、94式です。すぐに反映されます。"
+msgstr "逆噴射時に跳躍ユニットを回し、主ノズルで制動。オフでは従来どおり上部の小型噴射口を使用。F-4・F-15・94式が対象。"
 
 msgid "OFF (ORIGINAL)"
 msgstr "オフ（従来どおり）"
@@ -24917,25 +24917,25 @@ msgid "GROUND SKATE POSE"
 msgstr "地表滑走時の姿勢"
 
 msgid "ON: boosting along right over the ground, your TSF drops into a low, wide skating stance. OFF: the original pose.  Applies at once."
-msgstr "オンにすると、地表すれすれをブーストで移動するとき、戦術機が両脚を広げて腰を落とし、スケートのように滑走します。オフでは従来の姿勢になります。すぐに反映されます。"
+msgstr "地表すれすれでブーストすると、両脚を広げて腰を落とし、滑るように移動。オフで従来の姿勢。"
 
 msgid "36 MM CASINGS"
 msgstr "36 mm砲の排莢"
 
 msgid "Spent cases flying from the 36 mm guns. The rounds are caseless in the lore, so it's OFF to start with. The 57 mm always throws its cases.  Applies at once."
-msgstr "36 mm砲から空薬莢が飛び出す演出です。原作設定では薬莢のない弾を使うため、初期設定はオフです。57 mm砲は常に排莢します。すぐに反映されます。"
+msgstr "36 mm砲の排莢演出。原作ではケースレス弾のため初期値はオフ。57 mm砲は常に排莢。"
 
 msgid "HIT INTERFERENCE"
 msgstr "被弾時の映像の乱れ"
 
 msgid "LORE cockpit: the picture breaks up for a moment when your TSF is hit. VIEW ONLY: the HUD stays steady. OFF: none of it.  Applies at once."
-msgstr "「設定準拠」の管制ユニットで、被弾時に一瞬映像が乱れます。「視界のみ」ではHUDは乱れません。オフでは映像もHUDも乱れません。すぐに反映されます。"
+msgstr "「設定準拠」の管制ユニットで、被弾時に映像が一瞬乱れる。「視界のみ」ではHUDに影響なし。オフで映像・HUDともに乱れなし。"
 
 msgid "CHASE CAMERA ROLL"
 msgstr "追尾カメラの傾き"
 
 msgid "Third person only. HORIZON: the view keeps the horizon level. FOLLOW TSF: the view rolls with your TSF, so upside down it stays the right way up on screen and the world turns over instead. The cockpit is the same either way.  Applies at once."
-msgstr "三人称視点専用です。「水平維持」では地平線を水平に保ちます。「機体に追従」では機体と一緒に視点が回転し、背面飛行でも画面上の機体は正立したまま、周囲の景色が上下逆になります。コックピット視点には影響しません。すぐに反映されます。"
+msgstr "三人称視点専用。「水平維持」は地平線を水平に保つ。「機体に追従」は機体に合わせて視点が回転し、背面飛行時は機体が正立したまま景色が上下逆になる。コックピット視点には影響なし。"
 
 msgid "FOLLOW TSF"
 msgstr "機体に追従"
@@ -24947,7 +24947,7 @@ msgid "SWORD SPIN VIEW"
 msgstr "回転斬り中の視点"
 
 msgid "First person only. STEADY: the cockpit keeps facing your aim during the Q+E sword spin. SPINS WITH TSF: the view goes round with your TSF, which can make you feel sick. Always steady in VR.  Applies at once."
-msgstr "一人称視点専用です。「固定」ではQ+Eで回転斬りをしても視点は照準方向を向いたままです。「機体と回転」では機体と一緒に視点も回るため、酔いやすくなることがあります。VRでは常に固定です。すぐに反映されます。"
+msgstr "一人称視点での回転斬り（Q+E）に適用。「安定」は照準方向を維持。「機体と回転」は視点も回るため、酔いやすくなる場合あり。VRでは常に照準方向を維持。"
 
 msgid "SPINS WITH TSF"
 msgstr "機体と回転"
@@ -24959,34 +24959,34 @@ msgid "AUTO TERRAIN FOLLOW"
 msgstr "自動地形追従"
 
 msgid "ON: switching between NOE and jump mode turns terrain follow on by itself. OFF: both start without it, so your height is up to you. X still turns it on and off.  Applies at your next switch."
-msgstr "オンにすると、NOEと跳躍モードを切り替えるたびに地形追従が有効になります。オフではどちらも地形追従なしで始まり、自分で高度を調整します。Xでの切り替えは引き続き可能です。次のモード切り替えから反映されます。"
+msgstr "【次のモード切替から】オンでNOEと跳躍モードを切り替えるたびに地形追従を有効化。オフではどちらも地形追従なしで始まり、高度は自分で調整。Xでの切り替えは可能。"
 
 msgid "DISTRESS BEACONS"
 msgstr "救難ビーコン"
 
 msgid "Marks pilots in trouble, each with its own shape, colour and sound: pink for a TSF that's down, amber for an escape pod, yellow for a pilot on foot. STANDARD: small. BOLD: big, with their name. OFF: no marks or sound. Turn your own on or off from the radio wheel.  Applies at once."
-msgstr "救助が必要な衛士を色・形・音で識別します。ピンクは行動不能の戦術機、橙は脱出ポッド、黄は徒歩の衛士です。「標準」は小さく表示し、「強調」は名前付きで大きく表示します。「オフ」で表示と音を止めます。自分のビーコンは無線ホイールで切り替えられます。設定はすぐに反映されます。"
+msgstr "救助が必要な衛士を色・形・音で区別。ピンクは行動不能の戦術機、橙は脱出ポッド、黄は徒歩の衛士。「標準」は小さく表示し、「強調」は大きくして名前も表示。オフで表示と音を停止。自分のビーコンは無線ホイールで切り替え。"
 
 msgid "FLIGHT PATH MARKER"
 msgstr "飛行経路マーカー"
 
 msgid "ON: a small winged circle on the HUD shows where your TSF is actually going, apart from where it points and aims. A crossed circle: you're flying backwards. Only when flying or jumping at speed.  Applies at once."
-msgstr "オンにすると、機体の向きや照準とは別に、実際の進行方向をHUD上の小さな翼付きの丸で示します。丸に×が付くと後ろ向きに飛行中です。高速飛行中または高速跳躍中にのみ表示されます。すぐに反映されます。"
+msgstr "機体の向きや照準とは別に、実際の進行方向をHUD上の小さな翼付きの丸で表示。丸に×が付くと後ろ向きに飛行中。高速飛行・高速跳躍時のみ表示。"
 
 msgid "COLLISION WARNING"
 msgstr "衝突警報"
 
 msgid "ON: if your course will hit a big BETA, a wall, a building or the ground in about 2 seconds, the flight path marker turns red with COLLISION, and a red arrow points to it when it's off the screen, with a tone.  Applies at once."
-msgstr "オンにすると、約2秒後に大型のBETA、防壁、建物、地面に衝突する進路を取っている場合、警告音が鳴り、飛行経路マーカーが赤くなって「衝突」と表示されます。マーカーが画面外にあるときは赤い矢印で方向を示します。すぐに反映されます。"
+msgstr "約2秒後に大型BETA・壁・建物・地面に衝突すると予測したら、警告音とともに飛行経路マーカーが赤くなり「衝突」と表示。マーカーが画面外なら赤い矢印で方向を表示。"
 
 msgid "PILOT COMMS"
 msgstr "衛士の通信映像"
 
 msgid "A look only. OFF: a still picture beside the radio's words. CAMERA: a pilot talking on the radio moves and speaks in a small window low on the screen. VN LARGE: a bigger one where there is room. Not in VR; anyone without a moving face keeps the still picture.  Applies at once."
-msgstr "表示だけを変更します。オフでは無線の文字の横に静止画を表示します。「カメラ」では画面下の小窓に衛士が動いて話す様子を映します。「ノベルパート大」では空きがあれば小窓を大きくします。VRでは使えません。表情のアニメーションがない衛士は静止画のままです。すぐに反映されます。"
+msgstr "無線の表示のみ変更。オフでは字幕の横に静止画を表示。「カメラ」は話す衛士を画面下の小窓に映し、「ノベルパート大」は空きがあれば小窓を拡大。VRでは使用不可。表情のアニメーションがない衛士は静止画のまま。"
 
 msgid "NORTH UP: the scope stays fixed, N at the top. HEADING UP: the scope turns so the way your TSF faces is always up, and N moves round the edge. The zoom key changes the range.  Applies at once."
-msgstr "「北を上」ではレーダーを固定し、常にNが上になります。「機首を上」では自機の正面が常に上になるようレーダーが回転し、Nが外周を移動します。ズームキーで表示範囲を変更できます。すぐに反映されます。"
+msgstr "「北を上」は常にNを上に固定。「機首を上」は自機の正面が常に上になるようレーダーが回転し、Nが外周を移動。ズームキーで表示範囲を変更。"
 
 msgid "HEADING UP"
 msgstr "機首を上"
@@ -24998,10 +24998,10 @@ msgid "SQUADMATE MARKERS"
 msgstr "僚機マーカー"
 
 msgid "SUBTLE: a small faint triangle over each of your flight, gone when you're close. BOLD: a bigger green one with the distance, always there, and they're green on the radar too.  Applies at once."
-msgstr "「控えめ」では小隊の各機の上に小さな薄い三角形が表示され、近づくと消えます。「強調」では大きな緑の三角形と距離が常に表示され、レーダー上でも僚機が緑になります。すぐに反映されます。"
+msgstr "「控えめ」は僚機の上に小さな薄い三角形を表示し、近づくと消える。「強調」は大きな緑の三角形と距離を常に表示し、レーダー上の僚機も緑になる。"
 
 msgid "ONE LINE: the other flight shows as one line on the roster, \"SHIDEN FLIGHT 3/4\". EACH PILOT: a row for every pilot of it, under your own flight's.  Applies at once."
-msgstr "「1行」では別小隊を「シデン小隊 3/4」のように名簿の1行にまとめます。「衛士ごと」では自分の小隊の下に別小隊の衛士を1人1行で表示します。すぐに反映されます。"
+msgstr "「1行」は別小隊を「シデン小隊 3/4」のように名簿の1行にまとめる。「衛士ごと」は自小隊の下に別小隊の衛士を1人1行で表示。"
 
 msgid "EACH PILOT"
 msgstr "衛士ごと"
@@ -25013,7 +25013,7 @@ msgid "VR TURNING"
 msgstr "VRでの旋回"
 
 msgid "In a VR headset, the right stick turns your TSF: SMOOTH for as long as it's held, or in STEPS, so far for each flick, which is easier on the stomach."
-msgstr "VRヘッドセット使用時、右スティックで戦術機を旋回させます。「連続」では倒している間ずっと旋回します。「段階式」では倒すたびに一定の角度ずつ旋回するため、酔いにくくなります。"
+msgstr "VR使用時の右スティックによる旋回。「連続」は倒している間ずっと旋回。「段階式」は倒すたびに一定の角度ずつ旋回し、酔いにくい。"
 
 #, c-format
 msgid "STEPS: %d DEGREES"
@@ -25023,23 +25023,23 @@ msgid "LORE COCKPIT SEAT"
 msgstr "管制ユニットの座席（設定準拠）"
 
 msgid "LORE cockpit, with the sensor feed on. SHOWN: the seat, consoles and your pilot are half see-through. HIDDEN: none of them, just the world. With the feed off they're always there.  Applies at once."
-msgstr "「設定準拠」の管制ユニットでセンサー映像がオンのときに適用されます。「表示」では座席、コンソール、搭乗中の衛士が半透明になります。「非表示」ではすべて消えて機外の景色だけが見えます。センサー映像がオフのときは常に表示されます。すぐに反映されます。"
+msgstr "「設定準拠」でセンサー映像を使用中、「表示」は座席・コンソール・衛士を半透明にし、「非表示」は機外の景色だけを映す。センサー映像がオフなら常に表示。"
 
 msgid "DEATH SEQUENCES"
 msgstr "死亡時の演出"
 
 msgid "ON: your own death plays out in front of you. OFF: the picture just fades to static, then the mission info.  Applies at once."
-msgstr "オンにすると自分が死亡する様子が目の前で展開されます。オフでは映像が徐々に砂嵐に変わり、その後に任務情報が表示されます。すぐに反映されます。"
+msgstr "オンで自分が死亡する様子を表示。オフでは映像が徐々に砂嵐に変わり、任務情報に切り替わる。"
 
 msgid "TSF TEXTURES"
 msgstr "戦術機のテクスチャ"
 
 msgid "The wear, panel lines and grime on every TSF. OFF: flat paint.  Applies at once."
-msgstr "すべての戦術機の摩耗、パネルの継ぎ目、汚れを表示します。オフでは均一な塗装になります。すぐに反映されます。"
+msgstr "全機の摩耗・パネルの継ぎ目・汚れを表示。オフで均一な塗装。"
 
 #, c-format
 msgid "Plug one in and it works: Xbox, PlayStation, Switch and most others. Found: %s."
-msgstr "Xbox、PlayStation、Switchなど、ほとんどのコントローラーは接続するだけで使えます。検出結果：%s。"
+msgstr "Xbox・PlayStation・Switchなど、ほとんどのコントローラーは接続するだけで使用可能。検出結果は%s。"
 
 msgid "none plugged in"
 msgstr "接続なし"
@@ -25048,16 +25048,16 @@ msgid "AIM SPEED"
 msgstr "照準速度"
 
 msgid "How fast the aiming stick turns you, 1 to 10. It slows by itself when you zoom in."
-msgstr "照準スティックで旋回する速さを1～10で設定します。ズーム時は自動で遅くなります。"
+msgstr "照準スティックの旋回速度（1～10）。ズーム中は自動で減速。"
 
 msgid "INVERT AIM UP / DOWN"
 msgstr "照準の上下反転"
 
 msgid "ON: pull the stick back to look up, as in an aircraft."
-msgstr "オンにすると、航空機の操縦桿のようにスティックを手前に引くと上を向きます。"
+msgstr "オンで上下を反転。航空機の操縦桿と同じく、スティックを手前に引くと上を向く。"
 
 msgid "Which stick moves the TSF and which one aims."
-msgstr "移動と照準に使うスティックを選びます。"
+msgstr "移動と照準に使うスティックを選択。"
 
 msgid "LEFT AIMS"
 msgstr "左で照準"
@@ -25069,45 +25069,45 @@ msgid "STICK DEAD ZONE"
 msgstr "スティックのデッドゾーン"
 
 msgid "How far a stick moves before it counts. LARGE if yours drifts when you let go."
-msgstr "スティックをどこまで倒すと入力として認識するかを設定します。手を離しても勝手に動く場合は「大」にしてください。"
+msgstr "入力として認識されるまでのスティックの遊び。手を離しても勝手に動く場合は「大」を選択。"
 
 #, c-format
 msgid "Which button does what. The quick menu (%s) has every lesser switch, so they don't need one."
-msgstr "各ボタンの機能を設定します。使用頻度の低い切り替え操作はすべてクイックメニュー（%s）から行えるため、ボタンの割り当ては不要です。"
+msgstr "ボタンの割り当てを変更。使用頻度の低い操作はクイックメニュー（%s）から使えるため、割り当て不要。"
 
 msgid "CHANGE"
 msgstr "変更"
 
 msgid "Set up OpenRouter, Ollama or another service and the characters in the base answer whatever you type. Without one they use their written lines. Kept on this PC only."
-msgstr "OpenRouterやOllamaなどのサービスを設定すると、基地のキャラクターが自由入力の内容に応じて返事をします。未設定の場合は用意されたセリフを話します。設定はこのPCにのみ保存されます。"
+msgstr "OpenRouterやOllamaなどを設定すると、基地で自由入力に応じた返答が可能。未設定なら既定の台詞を使用。設定はこのPCにのみ保存。"
 
 msgid "AI CHAT MODEL"
 msgstr "AIチャットのモデル"
 
 msgid "Which model plays the characters on your service (and for your guests, if you share it)."
-msgstr "お使いのサービスでキャラクターを演じるモデルです。サービスを共有する場合はゲストにも適用されます。"
+msgstr "基地のキャラクターを演じるAIモデル。サービスを共有する場合はゲストにも適用。"
 
 msgid "SAVE CHAT LOGS"
 msgstr "チャットログを保存"
 
 msgid "ON: every chat with a character is saved as a text file on this PC, and the characters can look back through your earlier chats with them. OFF: nothing is saved and they only remember what's in their memory of you."
-msgstr "オンにすると、キャラクターとの会話をすべてこのPCにテキストファイルで保存します。キャラクターもあなたとの過去の会話を読み返せます。オフでは会話を保存せず、キャラクターが参照できるのはあなたに関する記憶だけです。"
+msgstr "会話をすべてこのPCにテキストで保存し、会話相手が過去のやり取りを参照できる。オフでは保存せず、相手はあなたに関する記憶だけを頼りに話す。"
 
 msgid "OPEN CHAT LOGS FOLDER"
 msgstr "チャットログのフォルダーを開く"
 
 msgid "One folder per pilot, one text file per character."
-msgstr "衛士ごとにフォルダーを作り、会話相手ごとに1つのテキストファイルを保存します。"
+msgstr "衛士別のフォルダーに、会話相手ごとにテキストファイルを1つずつ保存。"
 
 msgid "SHARE AI CHAT"
 msgstr "AIチャットを共有"
 
 #, c-format
 msgid "Guests without a key talk to the characters through yours. The key itself never leaves this PC.%s"
-msgstr "キーを持っていないゲストが、あなたのキーを使ってキャラクターと会話できるようになります。キー自体がこのPCの外に出ることはありません。%s"
+msgstr "キーを持たないゲストも、あなたのキーでキャラクターと会話可能。キー自体はこのPCの外に出ない。%s"
 
 msgid "  You have no key yet, so there's nothing to share."
-msgstr "  まだキーがないため、共有できません。"
+msgstr "  キーが未設定のため共有不可。"
 
 msgid ""
 "PREPARING GRAPHICS FOR FSR 2 / TAA\n"
@@ -78708,7 +78708,7 @@ msgid "HIDE DETAILS"
 msgstr "詳細を隠す"
 
 msgid "AUTO-CONFIGURE GRAPHICS: a short test flight measures this PC, then picks the best settings for a steady frame rate. Nothing is saved until you press APPLY."
-msgstr "グラフィック自動設定。短い試験飛行でPCの性能を測り、フレームレートが安定する設定を選びます。「適用」を押すまで保存されません。"
+msgstr "グラフィック自動設定。短いテスト飛行でPCの性能を測り、フレームレートが安定する設定を選択。「適用」を押すまで保存しない。"
 
 msgid "Back to the settings."
 msgstr "設定画面に戻る。"
@@ -80357,3 +80357,174 @@ msgstr "ゼロ・フォー、発進する。"
 #, c-format
 msgid "REMOVE THE LAST ROAD (%d ROADS)"
 msgstr "最後の道路を削除（全%d本）"
+
+msgid "The world view's resolution: the biggest GPU cost. The pixel modes keep the hard-pixel retro look. FSR 2 QUALITY: drawn at 2/3 and rebuilt to the window's size over several frames: steady thin lines, does its own anti-aliasing (ANTI-ALIASING set aside), but trails and grain on moving BETA and no faster than FULL WINDOW here (the upscale costs about what it saves). FSR 1: drawn at 2/3 and sharpened up to the window: SHARP's cost, crisper, edges a little harder.  Applies at once."
+msgstr "ゲーム画面の描画解像度。GPU負荷への影響が最も大きい。ピクセル指定はドットの際立つレトロな映像。「FSR 2 高画質」は2/3の解像度で描き、複数フレームから復元。細線は安定し、独自の処理で「アンチエイリアス」は無効。動くBETAには残像やざらつきが出る。拡大処理に負荷がかかり「ウィンドウと同じ」より速くはならない。「FSR 1」は2/3で描き、輪郭を強調して拡大。「シャープ」と同じ負荷でより鮮明になるが、輪郭はやや硬い。"
+
+msgid "Smooths jagged edges. MSAA costs GPU (4x the most) and only smooths the edges of shapes; FXAA is nearly free but softer; SMAA is nearly free and sharper than FXAA; MSAA 2X + SMAA (SHARP's): MSAA on the shapes' edges, SMAA on what it misses (wires, thin rails), at next to no extra cost. TAA blends over several frames: steady when still, but soft, and the BETA smear when they or you move fast. The cockpit keeps MSAA 2x with SMAA and TAA.  Applies at once."
+msgstr "輪郭のギザギザを軽減。MSAAは形状の輪郭だけに効き、GPU負荷は4Xで最大。FXAAとSMAAはどちらも軽く、FXAAはややぼやけ、SMAAはより鮮明。「シャープ」のMSAA 2X + SMAAは、MSAAで拾えない電線や細い手すりなどをわずかな追加負荷で補う。TAAは複数フレームを合成し、静止時は安定するがややぼやけ、自機やBETAが高速で動くとBETAの像が流れる。SMAA・TAAでも管制ユニットにはMSAA 2Xを併用。"
+
+msgid "Sun shadows from the machines. Costs GPU and draw calls; OFF is the original look.  Applies at once."
+msgstr "日光で機体が落とす影を表示。GPU負荷と描画命令が増加。オフで従来表示。"
+
+msgid "How far the world is drawn (distance fog hides the edge). Shorter saves GPU on big vistas; every BETA is still there.  Applies at once."
+msgstr "地形などを描く距離。遠景の端は霧で隠す。短くすると見晴らしのよい場所でGPU負荷が下がる。BETAの数や位置は変わらない。"
+
+msgid "How far TSFs and BETA keep their full meshes before simpler ones. Further costs GPU (triangles). SHORT up: the TSFs, their guns and shields lit per pixel (smooth, no triangles showing); STANDARD up: the army's vehicles and the props too. SHORTEST: lit per vertex, the cheapest.  Applies at once."
+msgstr "戦術機とBETAを簡略モデルに切り替える距離。遠くまで精密に描くほど三角形が増え、GPU負荷が上がる。「短」以上で戦術機・銃・盾の照明をピクセル単位で計算し、三角形の境目を滑らかにする。「標準」以上では軍用車両や小物にも適用。「最短」は頂点単位で計算し、負荷が最も軽い。"
+
+msgid "Extra BETA detail inside the optical zoom inset (Z): walking meshes far off. Costs GPU while zoomed.  Applies at once."
+msgstr "光学ズーム（Z）の小窓で遠くのBETAも歩行モデルで詳しく描画。ズーム中のGPU負荷が増加。"
+
+msgid "How far facades keep their windows, signs and wear. Costs GPU in towns.  Applies at once."
+msgstr "建物の窓・看板・外壁の傷みを描く距離。市街地でGPU負荷が増加。"
+
+msgid "Chunks, blood and ichor from kills and hits. Fewer: less GPU in big fights.  Applies at once."
+msgstr "命中・撃破時に飛び散る肉片・血・体液の量。減らすと大規模戦闘でのGPU負荷が下がる。"
+
+msgid "Sparks, dirt, scraps, BETA dust, chaff glitter. Fewer: less overdraw. Chaff blocks beams the same.  Applies at once."
+msgstr "火花・土煙・破片・BETAの粉じん・チャフのきらめきの量。減らすと重ね描きの負荷が軽くなる。チャフの光線遮断効果は同じ。"
+
+msgid "How far trees are drawn (and, with GROUND PAINTERLY, how far ahead its grass and bushes reach). Trees still stop rounds at any range. 1.4 KM (POTATO) also leaves out GROUND DETAIL's scatter and the GRASS (looks only).  Applies at once."
+msgstr "樹木を描く距離。「地面」が「絵画調」なら草や低木の描画距離にも適用。「1.4 km (小物なし)」では「地面の細部」の小物と「草」も非表示。見た目のみ変わり、距離にかかわらず木は弾を遮る。"
+
+msgid "The side and chin sensor screens' resolution and refresh: three extra views, GPU.  Applies at once."
+msgstr "側面と顎部のセンサーモニターの解像度と更新頻度。追加で3視点を描画するためGPU負荷が増加。"
+
+msgid "LOW: the original plain sky. MEDIUM: drifting clouds and their shadows, war smoke, a colour grade per weather, glow, rain on the screens, puddles, lightning, ash at the front. HIGH: more cloud layers, more ash. Small GPU cost.  Applies at once."
+msgstr "「低」は従来の空。「中」は流れる雲と影、戦煙、天候別の色調、光のにじみ、画面の雨粒、水たまり、稲妻、前線の灰を追加。「高」は雲の層と灰が増える。GPU負荷は軽め。"
+
+msgid "With SKY / WEATHER FX MEDIUM or HIGH. HIGH: volumetric cumulus, lit toward the sun (bright tops, darker bases, a silver lining round the sun), drifting with the wind over their own shadows; a heavy lumpy deck in grey weather; high cirrus; the sun hidden by the clouds that cross it. GPU only (drawn at half resolution), no CPU. STANDARD: the painted sky as before.  Applies at once."
+msgstr "「空・天候エフェクト」が「中」以上で有効。「標準」は従来の手描きの空。「高」は立体的な積雲と地上の影が風で動き、雲が日を遮る。日差しで雲の上部や縁が輝き、底は暗くなる。曇天時は厚い雲、高空には巻雲を描画。半解像度でGPUのみ使用。"
+
+msgid "Helps the BETA stand out from the ground and the air: darker living BETA, a soft contact shadow under the big ones (Grappler, Destroyer, Fort-class), under a grey sky a low sun direction behind the cloud (a lit and a shaded side) and a thinner ground haze, big cloud shadows drifting over the land (SKY / WEATHER FX MEDIUM or HIGH), darker smoother wet sand by the sea. No shadow maps; next to no cost. OFF: as before.  Applies at once."
+msgstr "生きたBETAを暗くし、要撃級・突撃級・要塞級の足元に影を付けて見分けやすくする。曇天では低い日差しで陰影を付け、地表のもやを軽減。「空・天候エフェクト」が「中」以上なら雲の影も移動。海辺の濡れた砂は暗く滑らかになる。シャドウマップ不使用で負荷はごく小さい。オフで従来表示。"
+
+msgid "Under a grey sky, a few faint beams of light falling through breaks in the cloud onto the land and the sea, slanting with the sun and drifting with the clouds. Small GPU cost. OFF: none.  Applies at once."
+msgstr "曇天時、雲の切れ間から陸や海へ差し込む淡い光の筋を表示。太陽の位置に合わせて傾き、雲とともに移動。GPU負荷はわずか。オフで非表示。"
+
+msgid "Screen-space ambient occlusion and bounce light (SSAO + SSIL): soft shade where things meet the ground and each other (under the machines, in the trenches, round the buildings), and a little of the lit ground's colour bounced back up onto them. GPU only, no CPU. OFF: as before.  Applies at once."
+msgstr "環境遮蔽と間接光（SSAO + SSIL）で、機体の下・塹壕の中・建物の周囲など、物が接する部分に柔らかな影を描く。日の当たる地面の色もわずかに照り返す。GPUのみ使用。オフで従来表示。"
+
+msgid "A thin lit haze in the air near you: the sun glows through it, and muzzle flashes, blasts, flares and the laser kills light the dust and smoke around them (thicker at the front and in bad weather). GPU only, no CPU. OFF (every preset): the plain distance fog alone.  Applies at once."
+msgstr "自機周辺のもやに日光がにじみ、発砲・爆発・フレア・レーザーによる撃破の光が砂ぼこりや煙を照らす。前線や悪天候では濃くなる。GPUのみ使用。全プリセットで初期値はオフ（遠景の霧のみ）。"
+
+msgid "The air shimmering behind the jump units' plumes while they fire (every machine) and for a moment round a Laser-class's beam: a faint refraction of what's behind. GPU only, no CPU. OFF: none.  Applies at once."
+msgstr "跳躍ユニットの噴射中は噴煙の後ろに陽炎が立ち、背景がわずかに屈折する（全機共通）。光線級の照射時も光線の周りに一瞬発生。GPUのみ使用。オフで効果なし。"
+
+msgid "The painted ground drawn through the engine's lighting (GROUND PAINTERLY): CONTACT SHADING's soft shade reaches it round the machines' and the BETA's feet and under walls, blasts and muzzle flashes light it, and SHADOWS fall on it. Same colours. GPU only. OFF: the ground lit by its own shader, as before.  Applies at once."
+msgstr "「地面」が「絵画調」なら手描きの地面にゲームエンジンの照明を適用。機体・BETA・壁の足元に「接触部の陰影」が付き、爆発や発砲の光と「影」の設定も反映。地面の色は変わらない。GPUのみ使用。オフで従来の専用シェーダーを使用。"
+
+msgid "The CPU spent on what you see and hear, never on what happens: how often and how far out the BETA's close-up animations (reaching, biting, idling, a herd's walk) are updated, how small a far TSF must be on screen before it's animated less often, and how many explosions, sounds and hull thumps play at once. LOW frees CPU in big fights on weaker PCs; POTATO goes further (the HUD's gauges and the radio box redrawn less often, the tank crews' idle motions, fewer BETA ground shadows, gore lying half as long). The fight itself (every BETA, hit and decision) is identical at every setting.  Applies at once."
+msgstr "映像と音声のCPU負荷を調整。近くのBETAの動作（手を伸ばす・噛みつく・待機・群れで歩く）の更新頻度と範囲、遠くの戦術機の更新頻度を下げる基準、爆発・効果音・機体への衝撃などの同時再生数が変わる。「低」は低性能PCでの大規模戦闘向け。「最軽量」はさらにHUDの計器・無線欄の更新と戦車乗員の待機動作を間引き、BETAの足元の影を減らし、肉片などが残る時間を半減。BETAの数や判断、命中判定には影響なし。"
+
+msgid "How near another TSF must be before its limbs are animated every frame. NEAR: every frame inside about 60 m, then every 2nd, 3rd, 4th and 8th frame as it gets further off (a little steppy on machines in the middle distance): about a quarter less CPU spent animating TSFs, most in a fight with many of them. FAR: every frame out to about 170 m, smoother, more CPU. (Distances at 1440p; EFFECTS & ANIMATION scales them.) Looks only: the machines fly and fight the same. NATIVE sets FAR, the other presets NEAR.  Applies at once."
+msgstr "他機の手足を毎フレーム描画する距離。「近」は約60 mまで。以遠は2・3・4・8フレームごとに更新。中距離で少しカクつくが、機体のアニメーションに使うCPU負荷が約25％減り、多数機の戦闘で特に有効。「遠」は約170 mまで。滑らかだがCPU負荷が増す。距離は1440p基準で「エフェクトとアニメーション (CPU)」により変動。飛行・戦闘への影響なし。「ネイティブ」は「遠」、他は「近」。"
+
+msgid "How far from you trees can be shot down. 300 M lets you bring down woods further out, but costs more CPU in big fights. 160 M is how it worked before 0.7.8. SHARP and NATIVE use 300 M, the other presets 160 M. Unlike the other CPU options, this one changes the fight, not just the look.  Applies at once."
+msgstr "自機から木を撃ち倒せる距離。300 mは遠くの木も倒せるが、大規模戦闘でCPU負荷が増加。160 mは0.7.8より前と同じ。「シャープ」「ネイティブ」は300 m、他のプリセットは160 m。他のCPU設定と違い、戦闘にも影響する。"
+
+msgid "Locks to the monitor's refresh: no tearing, a little more input latency. ADAPTIVE: locked while the game keeps up, but a frame that runs a little long is shown at once (a brief tear) instead of waiting a whole refresh: no drops from 60 straight to 30-40.  Applies at once."
+msgstr "モニターの更新に同期して画面のずれを防ぐ。入力遅延はやや増加。「適応型」は描画が間に合う間だけ同期し、少し遅れたフレームは次の更新を待たずに表示。一瞬ずれることはあるが、60 FPSから30～40 FPSへの急落を防ぐ。"
+
+msgid "Highest frame rate. Lower saves power and heat; UNLIMITED for the least latency.  Applies at once."
+msgstr "上限を下げると消費電力と発熱が減る。入力遅延を最小限にするなら「無制限」。"
+
+msgid "Windowed, borderless (fills the screen) or exclusive fullscreen (can be a little faster).  Applies at once."
+msgstr "「ウィンドウ」「ボーダーレス」（画面全体に表示）「フルスクリーン」（排他表示でやや高速な場合あり）から選択。"
+
+msgid "The pilot's field of view in the cockpit (the sensor pictures are the same).  Applies at once."
+msgstr "管制ユニット内の視野角。センサー映像には影響なし。"
+
+msgid "How the cockpit's display panels (and the zoom inset) show the sensor picture. CURRENT is the original greyed picture; the rest show it clear, with a touch of screen. No GPU difference.  Applies at once."
+msgstr "管制ユニットのモニターとズーム小窓に映るセンサー映像の質感。「現行」は従来の灰色がかった映像。他の設定では鮮明な映像にモニターらしい質感を加える。GPU負荷は同じ。"
+
+msgid "CLASSIC: the head sensor sees a fixed cone; side and chin sensors fill the rest at 20-30 Hz, and the screens stretch what none of them sees. NEW: the head sensor is fitted to your view every frame: nothing stretched or torn at the edges, and no extra sensor views to draw.  Applies at once."
+msgstr "「従来式」は頭部センサーの視野を固定し、側面と顎部のセンサーで残りを20～30 Hzで補う。死角は映像を引き伸ばして埋める。「新規」は毎フレーム視点に合わせて頭部センサーの視野を調整。画面端で映像が伸びたり途切れたりせず、追加のセンサー映像も不要。"
+
+msgid "CLASSIC: the armoured cockpit with its framed screens, consoles and walls. LORE: the Codex's control unit: the connect seat and its console arms in a sealed pod, the outside projected all round you with nothing framing it. Takes effect on the next sortie. In VR this is VR's own choice, LORE to begin with.  Applies at once."
+msgstr "【次の出撃から】「従来式」は枠付きモニター・コンソール・壁のある装甲コックピット。「設定準拠」は密閉ポッド内にコネクトシートとコンソールアームを備え、枠のない全周映像が視界を覆う管制ユニット。VRは別設定で、初期値は「設定準拠」。"
+
+msgid "How the pilot's head moves with the machine. SUBTLE: strafes and side kicks (A / D) ease the view over instead of jerking it, and NOE leans the view forward 3 degrees. FULL: the original sharp sideways response, and a 5 degree lean in NOE. The machine, its aim and the reticle are the same either way. No cost.  Applies at once."
+msgstr "機体の動きに合わせた衛士の頭の動き。「控えめ」は横移動や横への蹴り出し（A / D）で視点が緩やかに動き、NOE飛行時に3度前傾。「最大」は従来どおり横方向に鋭く反応し、NOE飛行時に5度前傾。機体の動作・照準・照準標は同じ。追加負荷なし。"
+
+msgid "Every shake and jolt of the view, cockpit and chase cameras alike: hits, landings, dashes, the guns, the hull shuddering low and fast. OFF: a steady view (the machine flies the same). No cost.  Applies at once."
+msgstr "被弾・着地・ダッシュ・発砲・低空高速飛行時の揺れを調整。コックピット視点と追尾視点の両方に適用。オフで揺れなし。飛行性能や処理負荷には影響なし。"
+
+msgid "The speed effects on the view: the air streaks and vapour rushing past, the field of view widening on boost, and the sensor pictures smearing (SPEED SMEAR sets how). OFF: a clear, steady picture at any speed. No cost.  Applies at once."
+msgstr "気流・水蒸気の流れやブースト時の視野の広がり、センサー映像の流れ（「高速時の残像」で調整）を表現。オフでは速度を問わず鮮明で安定した映像。追加負荷なし。"
+
+msgid "The sensor pictures smearing toward the edges at speed (and a colour split on boost). STRONG is the original, with the scanline tear. No GPU difference.  Applies at once."
+msgstr "高速移動時にセンサー映像が画面端へ流れ、ブースト時には色がずれる。「強」は走査線の乱れを含む従来表示。GPU負荷は同じ。"
+
+msgid "Low and fast: grass, leaves and grit streaking past in the first metres over the ground, the hull shuddering, the chase view banking into turns and buffeting. OFF: none of that (the jump units' dust and spray and the machines' contact shadows stay: they tell you you're on the units). Next to no cost.  Applies at once."
+msgstr "地表から数mを高速で飛ぶと草・葉・小石が流れ、機体が振動し、追尾視点が旋回に合わせて傾いたり風にあおられたりする。オフでも跳躍ユニットの使用を見分けられるよう、砂煙・水しぶき・機体の足元の影は残る。負荷はごくわずか。"
+
+msgid "A test look: thin ink lines and softly banded light on the machines, vehicles, buildings and the cockpit (never the BETA, the ground or the HUD). LIGHT costs a little GPU; STRONG is heavier ink for comparing. OFF is the normal look.  Applies at once."
+msgstr "試験機能。機体・車両・建物・管制ユニットに細い輪郭線を引き、明暗を柔らかく段階分けする。BETA・地面・HUDは対象外。「ライト」はGPU負荷がわずかに増加。「強」は比較用に輪郭線を太くする。オフで通常表示。"
+
+msgid "Retired: its pixel-art clutter, the little cone cedars and round bushes, is gone. The painterly layers replace it: GROUND, SKY STYLE, TREES, PROPS STYLE.  Applies at once."
+msgstr "廃止済み。ドット絵の円錐形の杉や丸い茂みはなくなり、絵画調の描画は「地面」「空のスタイル」「樹木」「建物・小物のスタイル」で個別に設定可能。"
+
+msgid "The sky and the far land (graphics layer 2). CLASSIC: the original. PAINTERLY: big painted cumulus lit on the sun's side and cool blue in the shade, a deeper blue overhead, a bank of cloud along the horizon (at SKY / WEATHER FX MEDIUM or HIGH), and three blue mountain ranges round the map, in a softer blue haze. AFTERNOON: the same under a low golden late-afternoon sun (long shadows, warm light, cool shade; fair weather). Small GPU cost.  Applies at once."
+msgstr "空と遠景（第2レイヤー）。「従来式」は元の表示。「絵画調」は青い陰影の手描き積雲、頭上の深い青空、青いもやにかすむ周囲の3連の山並みを描く。「空・天候エフェクト」が「中」以上なら地平線に雲を追加。「絵画調・午後」は晴天時に低い夕日が差し、暖かな金色の日なたと長く涼しげな影ができる。GPU負荷は軽め。"
+
+msgid "With GROUND PAINTERLY: 3D grass tufts, bushes and blades over the painted ground. OFF (default): the painted ground alone (no pop-in at speed).  Applies at once."
+msgstr "「地面」が「絵画調」なら手描きの地面に3Dの草むら・低木・草の葉を追加。オフ（初期設定）では手描きの地面だけを表示し、高速移動中も草が突然現れない。"
+
+msgid "With GROUND PAINTERLY: something every few hundred metres so the land isn't empty: boulders (more on the hills), old fences, dry-stone walls, stumps and logs, roadside shrines and jizo, signposts, utility poles, a broken-down car, ruined walls. Each one dissolves in and out with distance (no pop-in). Looks only: nothing to collide with. Small GPU cost.  Applies at once."
+msgstr "「地面」が「絵画調」なら数百mごとに小物を配置。丘の大岩、古い柵、空積みの石垣、切り株や丸太、道端の祠や地蔵、道標、電柱、故障車、崩れた壁などが距離に応じて徐々に現れたり消えたりする。見た目のみで衝突判定なし。GPU負荷はわずか。"
+
+msgid "The look of the land itself (graphics layer 1). CLASSIC: the original. PAINTERLY: the same land repainted by hand: painted grass with straw tones, warm brown earth, soft brushwork and soft blends between them (no camo blotches, no pixel noise), an overgrown old country road. Paint only: the ground's shape and everything on it are the same. Next to no GPU cost.  Applies at once."
+msgstr "地面の描画（第1レイヤー）。「従来式」は元の表示。「絵画調」はわら色の混じる草地と暖かな茶色の土を柔らかな筆致でなじませる。迷彩のようなまだら模様やドットのざらつきが消え、古い田舎道に草が茂る。地形や地上の物は変わらない。GPU負荷はごくわずか。"
+
+msgid "The look of the trees (graphics). CLASSIC: the original. PAINTERLY: hand-painted cedars, broadleaf trees, pines and bamboo built from painted leafy cards, softly lit, swaying in the wind; far off each turns into one painted card in the same spot, and further still melts into the painted forest. Looks only: the same trees in the same places, stopping rounds the same. Small GPU cost.  Applies at once."
+msgstr "「従来式」は元の表示。「絵画調」は手描きの葉を貼った平面を組み合わせ、杉・広葉樹・松・竹が柔らかな光を受けて風に揺れる。遠くでは同じ位置の1枚絵に切り替わり、さらに離れると背景の森に溶け込む。木の位置も弾を遮る効果も同じ。GPU負荷はわずか。"
+
+msgid "The trees along a city's streets, close to (KUNIHARA's cities for now). DETAILED: full trees with every branch and leaf modelled, a few willows, cedars and red maples among them, simpler at range. LIGHT: the lighter trees with leaves on painted cards: far fewer triangles and about 150 MB less video memory. Looks only: the same trees in the same places. Next sortie. MODEL DETAIL on POTATO always stands the light ones.  Applies at once."
+msgstr "【次の出撃から】国原の市街地で近くの街路樹に適用。「詳細」は枝葉まで立体的に描き、柳・杉・紅葉したカエデも混じる。遠くでは簡略化。「ライト」は葉を描いた平面で三角形を大幅に減らし、ビデオメモリを約150 MB節約。木の位置は同じ。「モデルの精細度」が「最短」なら常に「ライト」。"
+
+msgid "The soldiers, vehicle crews, civilians, army vehicles, evacuation ferries and landing craft. LIGHT: the simpler models, about half the triangles or fewer. DETAILED: the newer ones. Looks only. Next sortie. MODEL DETAIL on LOW or POTATO always uses the light ones.  Applies at once."
+msgstr "【次の出撃から】兵士・車両乗員・民間人・軍用車両・避難用フェリー・上陸用舟艇の見た目を変更。「ライト」は三角形を約半分以下に減らした簡易モデル、「詳細」は新しいモデル。「モデルの精細度」が「短」か「最短」なら常に「ライト」。"
+
+msgid "Buildings and props (graphics layer 3). CLASSIC: the original. PAINTERLY: every house, barn, hangar, works, bridge, pylon, shrine and fence repainted from one hand-painted set (pale plaster, dark cedar, kawara and tin roofs, thatch, concrete, steel, vermilion shrine wood), soft warm sunlight and cool shade, and buildings fading smoothly between their levels of detail instead of popping. The same shapes; nothing else changes. Small GPU cost.  Applies at once."
+msgstr "建物と小物の描画（第3レイヤー）。「従来式」は元の表示。「絵画調」は家・納屋・格納庫・工場・橋・鉄塔・神社・柵を共通の手描き素材で塗り直す。淡い漆喰、濃い杉材、瓦・トタン・茅葺きの屋根、コンクリート、鋼材、神社の朱塗りの木に暖かな日差しと涼しげな影を描く。建物の精細度も滑らかに切り替わる。形状は同じ。GPU負荷はわずか。"
+
+msgid "One switch for every visual overhaul option. ORIGINAL: the look from before the overhaul (SKY / WEATHER FX LOW, ANIME LOOK OFF, MISSION STYLE CLASSIC, GROUND CLASSIC, TREES CLASSIC, PROPS STYLE CLASSIC, the original BETA, COCKPIT VIEW CLASSIC, SPEED SMEAR STRONG, SPEED FX OFF, HUD MODE FIGURE OFF). MAIN GRAPHICS: the game's look (the painterly ground, sky, trees and props, ground detail, no grass, the new BETA, cockpit and speed FX). Anything changed after reads EXPERIMENTAL. Not here: the terrain version and the landmarks, which are the game's world (the host's in multiplayer), not per-player graphics.  Applies at once."
+msgstr "映像の刷新項目を一括変更。「オリジナル (旧版)」は空・天候エフェクトが低、アニメ調はオフ。任務の描画スタイル・地面・樹木・建物と小物・コックピット視点は従来式、BETAは旧版、高速時の残像は強、速度演出とHUDの機動状態表示はオフ。「標準グラフィック」は地面・空・樹木・建物と小物が絵画調で地面の細部はオン、草はオフ。BETA・コックピット視点・速度演出は新版。個別変更後は「試験設定 (混在)」と表示。BETAの外観変更は要再起動。地形のバージョンとランドマークは全員共通で、マルチではホストが設定。"
+
+msgid "SIMPLE: just LOOK. ADVANCED: every look and style layer under it, for experimenting (MAIN GRAPHICS is the game's look; anything else reads EXPERIMENTAL). The performance options on the left always show.  Applies at once."
+msgstr "「簡易」は「映像スタイル」のみ。「詳細」は各スタイルと描画レイヤーを個別に調整可能。「標準グラフィック」から変更すると「試験設定 (混在)」と表示。左のパフォーマンス設定は常時表示。"
+
+msgid "NEW: the overhauled BETA (models, skin, motion). ORIGINAL: as they were before the overhaul. Takes effect the next time the game starts.  Applies at once."
+msgstr "【要再起動】「新規」はモデル・表皮・動きを刷新したBETA。「オリジナル」は刷新前の姿。"
+
+msgid "A test grade: AGX swaps the filmic tonemap for AgX, with slightly cooler shadows and warmer highlights (the sand). Only with SKY / WEATHER FX MEDIUM or HIGH. OFF is the game's look. No cost.  Applies at once."
+msgstr "色調補正の試験機能。「AGX」はフィルミックからAgXに切り替え、影をやや寒色に、砂地などの明るい部分をやや暖色にする。「空・天候エフェクト」が「中」以上で有効。オフで通常表示。追加負荷なし。"
+
+msgid "A corner readout: FPS and frame time; DETAILED adds the CPU / GPU breakdown. In the base, F11 turns it on / off.  Applies at once."
+msgstr "画面隅にFPSとフレーム時間を表示。「詳細」でCPU・GPUの内訳を追加。基地ではF11で切り替え。"
+
+msgid "The little TSF hologram beside the SPEED readout: walking, on the jump units, NOE, HAF, down, on foot at a glance. Next to no cost.  Applies at once."
+msgstr "速度計の横に小さな戦術機のホログラムを表示。歩行・跳躍ユニット使用・NOE・HAF・転倒・降機中の状態がひと目で分かる。負荷はごくわずか。"
+
+msgid "The damage box (bottom right). HOLOGRAM: your own machine as a small turning hologram, each part cyan, amber, red or gone, and a hard hit called out on it (the part, what's left of it). CLASSIC: the flat FRONT / REAR diagram. AUTO: the hologram, CLASSIC on POTATO. The hologram costs a small render 15 times a second.  Applies at once."
+msgstr "右下の損傷表示。「ホログラム」は回転する自機の各部を水色・黄橙色・赤・消失で示し、大きな被害を受けると損傷部位と残り耐久度も表示。「従来式」は前面と背面の平面図。「自動」は通常ホログラムを使い、「最軽量」では従来式を使用。ホログラムは毎秒15回描画。"
+
+msgid "How the HUD is laid out. STANDARD: as ever. RING SIGHT, in third person only: a big ring round the reticle, SPEED and ALTITUDE as scrolling tapes left and right of your machine, four weapon panels bottom left and right, the radar top left and the damage display top right. LORE, in the cockpit and in third person: the same places dressed as a TSF's own display: teal flight brackets, a lower compass, stepped armament panels and one detailed contact at a time. In VR this is VR's own choice, LORE to begin with.  Applies at once."
+msgstr "「標準」は従来の配置。「環状照準器」は三人称視点専用。照準標を大きな円で囲み、機体の左右に目盛りが流れる速度計と高度計、左右下部に計4枚の兵装パネル、左上にレーダー、右上に損傷表示を配置。「設定準拠」はコックピット視点と三人称視点に対応。同じ配置で青緑の飛行指標・下部の方位計・階段状の兵装パネルを使い、探知目標の詳細は1件ずつ表示。VRは別設定で、初期値は「設定準拠」。"
+
+msgid "TSF MODEL: The machine you fly. The hangar's LOADOUT has it too, with its paint and weapons."
+msgstr "戦術機の機種: 搭乗機を選択。格納庫の「兵装」でも塗装や武器と一緒に選択可能。"
+
+msgid "FLIGHT 2 SORTIES: How often the other flight of your wing goes out on sorties of its own, after yours. The MISSION BOARD's FLIGHT 2 tab shows how they did. In multiplayer the host's setting counts."
+msgstr "第2小隊の出撃: 自分の出撃後、同じ部隊の第2小隊が単独で出撃する頻度。結果は作戦板の「第2小隊」タブで確認。マルチではホストの設定を適用。"
+
+msgid "POTATO: for very weak PCs (integrated graphics, old CPUs): ~480x270, the least of everything, the CPU's visual work cut furthest; the same fight. Click a preset, or use left / right. It sets the GPU and CPU options on the left (not the models, the motion effects or RENDER THREAD); change any of them and it reads CUSTOM."
+msgstr "最軽量：内蔵グラフィックや旧型CPUなど、性能が低いPC向け。約480x270で各項目を最低限に抑え、映像処理のCPU負荷も最小。戦闘内容は同じ。クリックか左右キーでプリセットを選択。左側のGPU・CPU設定が変わる。モデル・動きのエフェクト・描画スレッドは対象外。個別に変更すると「カスタム」と表示。"
+
+msgid "RETRO: the original look: 854x480, hard pixels, standard effects. Click a preset, or use left / right. It sets the GPU and CPU options on the left (not the models, the motion effects or RENDER THREAD); change any of them and it reads CUSTOM."
+msgstr "レトロ：従来の映像。854x480でドットの輪郭をくっきり描画し、エフェクトは標準。クリックか左右キーでプリセットを選択。左側のGPU・CPU設定が変わる。モデル・動きのエフェクト・描画スレッドは対象外。個別に変更すると「カスタム」と表示。"
+
+msgid "CUSTOM: your own settings. Click a preset, or use left / right. It sets the GPU and CPU options on the left (not the models, the motion effects or RENDER THREAD); change any of them and it reads CUSTOM."
+msgstr "カスタム：自分で調整した設定。クリックか左右キーでプリセットを選択。左側のGPU・CPU設定が変わる。モデル・動きのエフェクト・描画スレッドは対象外。個別に変更すると「カスタム」と表示。"
