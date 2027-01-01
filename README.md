@@ -1,8 +1,32 @@
 # Never Die in Vain 日本語化パッチ
 
-[**0.8.1-alpha 用 ZIP をダウンロード**](https://github.com/riyonasan/never-die-in-vain-ja/releases/download/v0.8.1-alpha/NDIV-0.8.1-alpha-ja.zip)　·　[ja.po 単体](https://github.com/riyonasan/never-die-in-vain-ja/releases/download/v0.8.1-alpha/ja.po)　·　[バージョン別の配布一覧](https://github.com/riyonasan/never-die-in-vain-ja/releases)
+[『Never Die in Vain』](https://ndiv.itch.io/neverdieinvain) の非公式日本語化パッチです。
 
-[『Never Die in Vain』](https://ndiv.itch.io/neverdieinvain) のメニュー、作戦説明、無線字幕、基地での会話、戦術機研究などを日本語化します。ゲームの翻訳機能を利用する非公式のファン翻訳です。ゲーム本体、実行プログラム、音声は含みません。
+メニューや設定画面をはじめ、作戦説明、戦闘中の無線字幕、基地での会話、戦術機の研究ツリーなどを日本語化します。
+
+[**0.8.1-alpha 用 ZIP をダウンロード**](https://github.com/riyonasan/never-die-in-vain-ja/releases/download/v0.8.1-alpha-r2/NDIV-0.8.1-alpha-ja-r2.zip)　·　[ja.po 単体](https://github.com/riyonasan/never-die-in-vain-ja/releases/download/v0.8.1-alpha-r2/ja.po)　·　[過去のバージョン](https://github.com/riyonasan/never-die-in-vain-ja/releases)
+
+## 翻訳の特徴
+
+### 『マブラヴ』の世界観を大切に
+
+原作でおなじみの用語や表記をできる限り取り入れ、原作ファンにも馴染みのある日本語を目指しています。
+
+| 英語 | 日本語訳 |
+|---|---|
+| Laserjagd | 光線級吶喊 |
+| Gun Sweeper | 強襲掃討 |
+| Storm Vanguard | 突撃前衛 |
+| Cockpit | 管制ユニット |
+| Hardsuit | 強化装備 |
+
+### 場面に応じた訳し分け
+
+同じ英単語でも、兵器を指す場合とBETAを指す場合で「戦車」と「戦車級」、「駆逐艦」と「突撃級」を使い分けています。
+
+### 戦況に応じて変化する無線にも対応
+
+選択した小隊名を呼ぶ無線や、戦果に応じて内容が変わる第2小隊の帰投報告など、プレイ中に変化する文章も日本語で楽しめます。
 
 ## 導入方法
 
@@ -21,21 +45,13 @@
 
 元に戻すときは、ゲームの言語を英語に切り替えて終了し、上記の `ja.po` を外してください。退避したファイルがある場合は元の場所に戻します。
 
-## 翻訳について
+## 注意事項
 
-上のダウンロードリンクは 0.8.1-alpha の配布版です。翻訳ひな形全17,655件に対応し、差し込み文など7,914件を追加しています。マップの取り込み、救難ビーコン、衛士の救助に対応し、自販機の「押す」と作戦の「進撃」、対戦の「引き分け」と訓練の「抜刀」を訳し分けました。
+- ゲーム本体、実行プログラム、音声は含まれていません。
+- ゲーム側の仕様により、一部のコールサインが一般名詞として翻訳されたり、作戦説明に選択した小隊名が反映されなかったりする場合があります。
+- 本パッチはAIを活用して翻訳・校正しています。
 
-`main` の開発版では設定の説明を短くし、再起動が必要な場合や次の出撃から反映される場合など、変更がすぐに反映されないときに時期を明記しました。ゲームが組み立てる設定文を57件追加し、ひな形外の項目は計7,971件です。この変更はまだ配布版に含まれません。
-
-0.8.0-alpha をお使いの方は [旧版のダウンロードページ](https://github.com/riyonasan/never-die-in-vain-ja/releases/tag/v0.8.0-alpha) をご利用ください。
-
-戦車と戦車級、駆逐艦と突撃級など、同じ英単語でも対象に合わせて訳し分けています。戦術機の操縦区画には「管制ユニット」、視点の名称には「コックピット視点」を使っています。
-
-小隊名を変えたときの無線や第2小隊の帰投報告など、ゲームが組み立てる文章も収録しています。翻訳チェックで「No longer in the game」に数えられる追加項目は、そのまま残してください。
-
-ゲーム側の処理により、一部のコールサインが一般名詞として訳されたり、作戦説明で選択した小隊名が反映されなかったりする場合があります。
-
-誤訳や文字切れを見つけたら、[Issues](https://github.com/riyonasan/never-die-in-vain-ja/issues) でゲームのバージョンと表示された場面、気になった文を教えてください。AIを使って翻訳・校正し、プレイ中に見つかった問題を順次修正しています。
+誤訳や文字切れなどを見つけた場合は、[Issues](https://github.com/riyonasan/never-die-in-vain-ja/issues) からお知らせください。
 
 ## クレジットと利用条件
 
@@ -43,5 +59,3 @@
 - 日本語訳・校正　riyonasan。英語原文を翻訳し、既存の日本語字幕を一部改訂しています。ゲームのオリジナル文章には [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) が適用されます。
 - 戦術機研究ツリーは Xinba 氏の制作です。関連する翻訳用テキストは許可を得て収録しています。研究ツリーは上記ライセンスの対象外です。再配布は作者にご確認ください。
 - マブラヴおよび関連する知的財産の権利は各権利者に帰属します。
-
-Unofficial Japanese translation for Never Die in Vain 0.8.1-alpha. Place `ja.po` in `user-dropbox` beside `NDIV.exe`, then select Japanese in Settings → Gameplay → Language. For translated radio subtitles, set Audio → Subtitles to English.
